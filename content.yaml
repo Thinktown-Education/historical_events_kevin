@@ -1,0 +1,1080 @@
+# =====================================================================
+#  WEBSITE CONTENT
+#
+#  This is the only file you need to change to update the website.
+#  See README.md, section "Editing guide", for step-by-step help.
+#  content.yaml.example has a smaller example of every option.
+#
+#  Quick tips:
+#  - Lines that start with # are notes. The website ignores them.
+#  - Spaces at the start of a line matter. Use spaces, never tabs.
+#  - Put short text inside "double quotes".
+#
+#  NOTE: Text comes from testdata.txt. Marker locations are best guesses.
+#  All media (images, videos) and links are SAMPLES and are not related
+#  to the events. Replace them with real ones.
+# =====================================================================
+
+site:
+  title: "Climate and Civilisation"
+  subtitle: "How the Medieval Warm Period and the Little Ice Age shaped history (900 - 1830)"
+
+map:
+  # Where the map starts: [latitude, longitude]
+  center: [35.0, 60.0]
+  # How close the map starts: 1 = whole world, 18 = one street
+  zoom: 3
+
+# Each period is one button on the timeline, in this order.
+periods:
+
+  # ===================================================================
+  - name: "Medieval Warm Age"
+    years: "900 - 1300"
+    description: "A time of milder climate across much of the Northern Hemisphere. Click a numbered point on the map to see what happened in each region."
+    events:
+
+      - title: "High Medieval Ages"
+        subtitle: "Europe, ~1000 - 1300"
+        location: [50.5, 10.0]
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Sample image - not related to this event."
+        body: |
+          A period of mostly endured economic, cultural and political development and population growth in Catholic Europe seeing the peak of fief-based European feudalism.
+
+          Starts with the initial consolidation of major Catholic monarchies(including The Holy Roman Empire, France, England, Hungary, Sicily and Castile&Leon) by the late 10th century to the late 11th century.
+
+          Rapid population growth brought the total population of Europe to over 70 million and the population of many areas to levels exceeding those by Late Antiquity and not seen for centuries after.
+
+          Early urbanisation occured as trade and artisanal economy developed and new trade routes are established, which further gave rise to communal autonomous movements and free cities.
+
+          Culture and science simulatenously flourished in a process sometimes related to as "Renaissance of the 12th Century" which saw translation of classical Greco-Roman works from Arabian back into Latin, rise of scholasticism and what was later known as "Gothic Architecture".
+
+          Large amounts of uncultivated land were reclaimed in a mutualistic positive cycle with population growth, and amassed population further drove external expansions such as The Crusades and the German Ostsiedlung.
+
+          This period is commonly seen to have ended at around 1315~17 as the weather started to turn cooler and a great famine occured, eventually leading to the population growth slowing down and starting what was referred to as "The Crisises of the Late Medieval Period".
+        see_also:
+          - text: "High Middle Ages on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/High_Middle_Ages"
+          - text: "Medieval Warm Period on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Medieval_Warm_Period"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Western Europe"
+        subtitle: "~1000 - 1300"
+        location: [47.0, 2.0]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/western-europe/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          France emerged as a center of medieval European civilisation with its continuous economic and political development into an exemplar for fief-based feudal and aristocratic system. The British isles also saw significant population growth, economic development and political transformation starting the Norman Conquest of 1066. The Netherlands undergone substantial economic development with the prosperity of commerce and artisanal manufactores and became one of the most urbanised regions in all Europe. A thrive in culture was also seen as "Gothic" architecture flourished and public-facing epic and poetry such as the chanson de geste developed.
+        see_also:
+          - text: "Norman Conquest on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Norman_Conquest"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Southern Europe"
+        subtitle: "~1000 - 1300"
+        location: [42.8, 12.0]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Italy underwent substantial population and economic recovery and political transformation after the turmoil of the early medieval ages/"Dark Age". City-states in middle and Northern Italy thrived with prosperity of artisanal manufactores and control of lucrative trade routes while pursuing their own political autonomy and successfully resisting attempts to establish dominance from foreign powers, making the area the most urbanised in all Europe. The majority of southern Italy saw the consolidation of an unified kingdom and simillarly experienced significant economic development. The entirety of Italy acted as a center of culture, science, academics and religion.
+
+          Iberia saw the climax of the Reconquistia, with the Christians mostly victorious by the start of the 14th century. The Christian phase of convivencia reached its peak as multicultural synthetic institutions were established and Christian, Jewish and Muslim communities coexisted accross the Southern half of the peninsula.
+        see_also:
+          - text: "Reconquista on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Reconquista"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Central Europe"
+        subtitle: "~1000 - 1300"
+        location: [49.5, 16.0]
+        body: |
+          The region simillarly overwent substantial population and economic growth and political transformation. The Holy Roman Empire was established and consolidated and had undergone a series of events that gradually transformed it into the decentralised state that people later were more familiar with, and Catholicism and feudalism spread to regions beyond the original Roman borders such as Bohemia, Hungary and Poland where new feudal monarchies were established and consolidated under the guidance of these principles. The German Ostsiedlung expanded their ethnic border Eastwards and populated the undeveloped lands of the eastern North European Plain and the Pannonian Plain. New trade routes deeply connected these areas to the traditional economic centers in the Mediterraenan basin, giving rise to free cities relying on commerce across greater Germania and iconically the establishment of the Hanseatic league.
+        see_also:
+          - text: "Hanseatic League on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Hanseatic_League"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Northern Europe"
+        subtitle: "~1000 - 1300"
+        location: [60.5, 14.0]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          The region underwent a profound political and cultural transformation as the Viking Age subsided and consolidated Catholic monarchies emerged in Denmark, Norway, and Sweden. Benefiting directly from the warmer climate of the Medieval Warm Period, Scandinavia experienced extended growing seasons and the retreat of sea ice, which enabled northward agricultural expansion, steady population growth, and uninterrupted maritime trade across the North and Baltic Seas. This climatic warmth similarly facilitated Norse exploration and settlement across the North Atlantic into Iceland and Greenland. Urbanization progressed steadily with the establishment of commercial towns integrated into the burgeoning Baltic trade networks alongside the Hanseatic League. Culture and learning flourished through the Latinization of local administration, the construction of Romanesque and Gothic stone cathedrals, and the recording of vernacular literature, most notably the Icelandic sagas and Eddas, before cooling temperatures in the early 14th century began straining marginal northern settlements.
+        see_also:
+          - text: "Norse colonization of North America on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Norse_colonization_of_North_America"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Eastern Europe"
+        subtitle: "~1000 - 1300"
+        location: [50.45, 30.52]
+        media:
+          type: image
+          url: "assets/sample-map.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          Eastern Europe saw the consolidation and golden age of Kievan Rus’, a vast federation of East Slavic principalities centered around Kiev that adopted Orthodox Christianity and Byzantine cultural models. Milder climatic conditions fostered agricultural surpluses across the fertile forest-steppe zone, driving demographic expansion and the proliferation of fortified urban centers like Novgorod and Vladimir, which thrived on lucrative riverine trade routes linking the Baltic to the Black Sea. Cultural and intellectual life blossomed through the spread of Church Slavonic literacy, monumental Russo-Byzantine church architecture, iconography, and early legal codifications such as the Russkaya Pravda. However, internal dynastic fragmentation weakened political unity by the 12th century, leaving the fragmented principalities vulnerable to external nomadic pressures and ultimately culminating in the devastating Mongol invasions of the late 1230s and 1240s, which halted urban and demographic growth across the region.
+        see_also:
+          - text: "Kievan Rus' on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Kievan_Rus%27"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "High Medieval Ages - Balkans & Asia Minor"
+        subtitle: "~1000 - 1300"
+        location: [41.01, 28.98]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/balkans/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          The region experienced dramatic geopolitical shifts marked by the Macedonian Renaissance and subsequent decline of the Byzantine Empire alongside the rise of distinct Balkan polities and Turkic states. Initially, favorable climatic stability supported agrarian recovery and urban prosperity in Constantinople, fueling a vibrant cultural and scientific revival characterized by the preservation of classical Greek scholarship, advancements in mathematics and medicine, and iconic Macedonian and Komnenian art and architecture. However, following the Battle of Manzikert in 1071, Seljuk Turks settled the Anatolian plateau, establishing the Sultanate of Rum and transforming the demographic and cultural landscape into a Persianate-Islamic center of architecture and Sufism. Meanwhile, the Balkans saw the resurgence of the Second Bulgarian Empire and the consolidation of the Serbian Kingdom, which developed rich Orthodox artistic and literary traditions despite recurrent warfare, the Fourth Crusade's sack of Constantinople, and localized arid spells that periodically disrupted agrarian taxation. In general, the region in this period frequently demonstrated featurs of economic and cultural prosperity at relatively peaceful and stable occasions, but devastative geopolitical turmoil largely disturbed development.
+        see_also:
+          - text: "Battle of Manzikert on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Song Dynasty"
+        subtitle: "China, 960 - 1279"
+        location: [34.8, 114.3]
+        media:
+          type: image
+          url: "assets/sample-sunset.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          A period starting by the re-establishment of an unified regime after the decades of turmoil of the "Five Dynasties and Ten Kingdoms" period, known primarily for its military inferiority coinciding with economic prosperity. The dynasty lost control of the traditional Chinese heartland around the Yellow River in the late 1120s following a sudden military disaster, but endured for more than a century later keeping control of the lands of Southern China, eventually resulting in a China's economic center effectively shifting South. Introduction of new early-ripening rice variants and expansion of rice cultivation drove rapid population growth that furthermore triggered significant economic growth encompassing urbanisation, regional specialisation, commerical prosperity, establishment of the world's first paper money system and even arguable the emergency of a form of proto-market economy. Economic prosperity furthermore drove flourishment of culture, sciences, technology, maths, philosophy and architecture, including the initial invention of fire powder. The dynasty ultimately fell to Mongolian invasion by 1279.
+        see_also:
+          - text: "Song dynasty on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Song_dynasty"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Iranian Intermezzo"
+        subtitle: "Iranian Plateau, ~821 - 1055"
+        location: [39.77, 64.42]
+        media:
+          type: youtube
+          url: "https://youtu.be/jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          A period marked by the decline of Abbasid caliphal authority and the resurgence of native Iranian dynasties—such as the Tahirids, Saffarids, Samanids, and Buyids—that restored political autonomy and cultural identity across the Iranian Plateau and Transoxiana. Benefiting from relatively stable climatic conditions and intensive maintenance of subterranean qanat irrigation networks, regions like Khorasan and Transoxiana sustained high agricultural productivity, booming oasis urbanism, and immense commercial wealth along the Silk Road. This economic vitality propelled the "Islamic Golden Age" to its zenith, turning cities like Bukhara, Nishapur, and Rayy into premier global centers of science, medicine, astronomy, and philosophy, producing towering polymaths such as Avicenna and al-Biruni. Culturally, the era sparked the New Persian literary renaissance, revivifying the Persian language written in Arabic script through poets like Ferdowsi, before severe 11th-century cold spells, droughts, and nomadic migrations culminated in the Seljuk Turkic conquest. While a large proportion of the fruits of this period of renaissance saw continuous under the Perisanate Seljuk and Khwarezmian dynasties, severe devastation from the Mongolian conquests of the 1230~50s effectively disrupted any further significant development later.
+        see_also:
+          - text: "Iranian Intermezzo on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Iranian_Intermezzo"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Islamic Middle Period - Egypt"
+        subtitle: "New Heartland of Islamic Civilisation"
+        location: [30.04, 31.24]
+        body: |
+          Following the decline of Baghdad, Egypt emerged as the premier political, economic, and intellectual center of the Islamic world under the Shia Fatimids, Sunni Ayyubids, and early Mamluks. Regular Nile floods during this climatic era sustained abundant agricultural yields, while the redirection of Indian Ocean-Mediterranean spice trade through the Red Sea fueled immense commercial wealth and rapid urbanization in Cairo. This prosperity funded monumental architecture, renowned institutions of learning like Al-Azhar, and major advancements in medicine, optics, and astronomy by scholars such as Ibn al-Haytham and Maimonides. However, the region remained acutely sensitive to hydrological shifts; periodic low-Nile anomalies—most notably the catastrophic Mustansirite Hardship in the 1060s—triggered severe famines and plagues, while the eventual onset of cooler, more erratic climatic patterns in the 14th century began straining Mamluk agrarian revenues.
+        see_also:
+          - text: "Fatimid Caliphate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Fatimid_Caliphate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Islamic Middle Period - Maghreb"
+        subtitle: "Almoravid & Almohad empires"
+        location: [31.63, -8.0]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          The Maghreb experienced sweeping political unification and cultural transformation under the Amazigh (Berber) Almoravid and Almohad empires, which forged vast states stretching from the Sahara to Al-Andalus(Iberia). Favorable climatic conditions during the Medieval Warm Period supported expanded agricultural production along the coastal plains and revitalized trans-Saharan trade routes, channeling West African gold and salt into flourishing urban hubs like Marrakech, Fez, and Tunis. This economic vitality propelled a golden age of Western Islamic philosophy, science, and architecture, producing towering intellectuals such as Averroes (Ibn Rushd) and Ibn Tufayl alongside iconic Almohad minarets and madrasas.
+        see_also:
+          - text: "Almohad Caliphate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Almohad_Caliphate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Late Classical & Mid-early Feudal Japan"
+        subtitle: "Japan"
+        location: [35.01, 135.77]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/japan-heian/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Transitioning from the aristocratic Heian period to the warrior-dominated Kamakura shogunate, Japan underwent a fundamental shift from centralized imperial bureaucracy to decentralized feudal governance. The warmer climate of the Medieval Warm Period initially facilitated agricultural expansion, land reclamation, and population growth across the archipelago, though intermittent volcanic eruptions, droughts, and severe famines—such as the Yōwa famine of the 1180s—aggravated social unrest and accelerated the rise of the provincial samurai class. Despite political upheaval, culture and learning flourished: the late Heian court produced timeless vernacular literature like The Tale of Genji, while the Kamakura era saw the popularization of Pure Land and Zen Buddhism, refined swordsmithing, and realistic sculpture.
+        see_also:
+          - text: "Kamakura shogunate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Kamakura_shogunate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Pax Mongolica"
+        subtitle: "Western Steppes"
+        location: [48.5, 52.0]
+        media:
+          type: image
+          url: "assets/sample-portrait.jpg"
+          credit: "Sample tall JPG image"
+          caption: "Tall image shown whole inside the box (default fit). Click it to open full size."
+        body: |
+          Across the Pontic-Caspian and Kazakh steppes, the Medieval Warm Period provided favorable climatic stability, expanding lush grasslands and multiplying grazing capacities that sustained successive Turkic confederations—notably the Pechenegs, Oghuz, and Kipchak-Cumans. These pastoral societies accumulated wealth by controlling overland trade arteries connecting Eastern Europe, Byzantium, and the Islamic world through dynamic military and mercantile networks.
+
+          However, this decentralized equilibrium was dramatically transformed as peak climatic warmth in the late 12th and early 13th centuries supercharged pastoral productivity, paving the way for cultivation of military power and the historic rise of the Mongol Empire. Under Genghis Khan and his successors, the unprecedented political and military unification of nomadic tribes forged a formidable war machine. Sweeping westward across the Pontic-Caspian steppes in the 1220s–1240s, Mongol armies subjugated local principalities and established the Golden Horde, binding the vast grasslands into a colossal imperial framework.
+
+          This monumental expansion inaugurated the Pax Mongolica—a brief yet transformative era of trans-Eurasian integration. Protected trade routes and efficient communication systems (Yam) turned the Western Steppes into vibrant commercial and cultural crossroads where merchants, diplomats, and scholars exchanged goods, technologies, and ideas between Europe, the Middle East, and East Asia. Though short-lasting and politically volatile, this Mongol-forged unity enabled unprecedented global connectivity before shifting climatic conditions and internal fractures dissolved the realm.
+        see_also:
+          - text: "Pax Mongolica on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Pax_Mongolica"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "From \"Barbarians\" to \"Northern Dynasty (of China)\""
+        subtitle: "Eastern Steppes"
+        location: [43.95, 119.38]
+        body: |
+          The Eastern Steppes and Manchuria witnessed the transformation of semi-nomadic and forest-steppe peoples—the Khitan Liao, Tangut Western Xia, and Jurchen Jin—into sophisticated, Sinicized conquest dynasties governing northern China. Warmer temperatures and increased precipitation on the Mongolian plateau during the Medieval Warm Period expanded grazing capacities and enabled localized agriculture, fueling demographic growth and state formation. Adopting Chinese bureaucratic institutions while preserving native martial traditions, these regimes presided over thriving economies, print culture, Buddhist scholarship, and distinctive architecture, acting as vital commercial bridges along the Silk Road. In the early 13th century, peak climatic warmth and abundant rainfall in Mongolia supercharged pastoral productivity, enabling Genghis Khan to unify the steppe tribes and launch the Mongol Empire, which subsequently conquered the Jin, Xia, and Song to establish the Yuan Dynasty.
+        see_also:
+          - text: "Liao dynasty on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Liao_dynasty"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Khmer Empire"
+        subtitle: "Southeast Asia"
+        location: [13.41, 103.87]
+        media:
+          type: image
+          url: "assets/sample-city.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          Centered at Angkor in modern Cambodia, the Khmer Empire reached its territorial, demographic, and architectural zenith between the 10th and 13th centuries. The empire's prosperity relied directly on the stable, abundant summer monsoons of the Medieval Warm Period, which Khmer engineers harnessed through a monumental hydraulic network of reservoirs (barays), canals, and dikes to cultivate multiple annual rice harvests and support a massive urban population. This agricultural surplus financed the construction of iconic temple-mountains—most notably Angkor Wat and the Bayon—alongside advancements in Sanskrit and Old Khmer literature, state medicine, and hydraulic engineering.
+        see_also:
+          - text: "Khmer Empire on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Khmer_Empire"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Zenith of Chola & Introduction of Islamism"
+        subtitle: "India"
+        location: [10.78, 79.13]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          During the Medieval Warm Period, the Indian subcontinent experienced substantial demographic growth, agrarian expansion, and vibrant cultural synthesis amidst shifting political landscapes. Generally stable and abundant Indian Ocean summer monsoons sustained intensive wet-rice and cash-crop cultivation across the Indo-Gangetic Plain and the river deltas of the Deccan and South India, fueling urbanization and booming maritime commerce. In the south, the Chola Empire reached its zenith, projecting naval power across the Bay of Bengal and constructing monumental granite temples like Brihadisvara while advancing bronze metallurgy and Tamil literature. In the north, following centuries of Rajput rule, Turkic-Persian invasions established the Delhi Sultanate in 1206, introducing Persianate administrative institutions, paper-making, and Indo-Islamic architecture. Across the subcontinent, science and philosophy flourished—marked by Bhaskara II's breakthroughs in calculus and astronomy alongside the rise of the devotional Bhakti movement.
+        see_also:
+          - text: "Chola dynasty on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Chola_dynasty"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Zagwe & Early Solomonic Revival"
+        subtitle: "Horn of Africa"
+        location: [12.03, 39.04]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/lalibela/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Following the decline of the Aksumite Empire, the Horn of Africa experienced a significant political, economic, and cultural resurgence under the Christian Zagwe dynasty and the subsequent restoration of the Solomonic dynasty in 1270, alongside thriving Islamic coastal sultanates like Ifat and Mogadishu. Generally favorable and reliable seasonal rainfall across the Ethiopian Highlands during the Medieval Warm Period sustained abundant teff, barley, and sorghum harvests, driving population growth and southward territorial expansion. Simultaneously, predictable Indian Ocean monsoon winds revitalized Red Sea and East African maritime commerce, enriching coastal port cities and inland trade routes. This prosperity fueled extraordinary artistic and architectural achievements—most famously the monumental rock-hewn churches of Lalibela—alongside a golden age of Ge'ez liturgical literature, historiography, and vibrant Islamic coral-stone urbanism along the Somali coast.
+        see_also:
+          - text: "Zagwe dynasty on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Zagwe_dynasty"
+        references:
+          - "Project research notes (testdata.txt)"
+
+  # ===================================================================
+  - name: "Early Little Ice Age"
+    years: "1300 - 1400"
+    description: "The climate turned cooler and less stable. Famine, the Black Death, and war hit many regions at the same time."
+    events:
+
+      - title: "Hundred Years War"
+        subtitle: "Western Europe"
+        location: [48.8, 1.5]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/hundred-years/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Transitioning into the early Little Ice Age, Western Europe suffered severe ecological and geopolitical upheaval, anchored by the protracted dynastic conflict between England and France (1337–1453). Torrential rains and cooling temperatures triggered the Great Famine of 1315–1317, halting centuries of demographic growth and leaving an undernourished population acutely vulnerable when the Black Death struck in 1347, wiping out roughly a third to half of the region's inhabitants. Chronic warfare, agricultural contraction, and punitive taxation provoked widespread peasant uprisings such as the French Jacquerie and the English Peasants' Revolt, while fundamentally eroding traditional feudalism in favor of centralized taxation and professional armies. Despite pervasive devastation, the era witnessed significant developments in military technology—such as gunpowder artillery and the longbow—alongside a rise of vernacular literature.
+        see_also:
+          - text: "Hundred Years' War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+          - text: "Black Death on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Black_Death"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Crisis of the Late Medieval Ages - Middle Europe"
+        location: [50.08, 14.42]
+        media:
+          type: image
+          url: "assets/sample-diagram.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          The Holy Roman Empire, Bohemia, and Poland experienced profound demographic, economic, and social disruption as the cooling climate curtailed growing seasons across Central Europe. Repeated harvest failures in the 1310s were compounded by the arrival of the Black Death in 1348–1350, which devastated urban centers, halted the eastward German Ostsiedlung, and left thousands of rural settlements permanently abandoned. Economic contraction and acute labor shortages intensified social tensions, sparking violent pogroms against Jewish communities and fueling religious dissent that culminated in the Bohemian Hussite movement. Politically, imperial authority fragmented further following the Golden Bull of 1356, shifting power toward territorial princes and commercial leagues like the Hanseatic League.
+        see_also:
+          - text: "Golden Bull of 1356 on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Golden_Bull_of_1356"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 抱团取暖，可以在此处增加complexity分析 (Kalmar Union)
+      - title: "Crisis of the Late Medieval Ages - Northern Europe"
+        location: [56.66, 16.36]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          Situated at the northern margins of European agriculture, Scandinavia suffered acutely from the onset of cooler temperatures and advancing sea ice around 1300. Shorter growing seasons caused widespread crop failures, livestock mortality, and the gradual abandonment of northern farms, while worsening North Atlantic storms severed maritime links and ultimately doomed the Norse settlements in Greenland. The Black Death arrived in 1349 with catastrophic severity—killing upwards of half to two-thirds of Norway's population—which crippled agrarian tax revenues and hollowed out the native nobility. This demographic and economic collapse paved the way for political consolidation under the Kalmar Union in 1397, uniting Denmark, Norway, and Sweden under a single monarch to counter German Hanseatic commercial dominance. Amid the turmoil, cultural production shifted away from the classical saga tradition toward religious mysticism, exemplified by Saint Bridget of Sweden, and practical vernacular chronicles.
+        see_also:
+          - text: "Kalmar Union on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Kalmar_Union"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 可以在此处增加complexity分析 (double-entry bookkeeping)
+      - title: "Crisis of the Late Medieval Ages - Southern Europe"
+        location: [43.77, 11.25]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Southern Europe endured severe climatic volatility, alternating between destructive floods and prolonged droughts that undermined food security across the densely urbanized Mediterranean basin. The arrival of the Black Death in 1347 via Mediterranean trade routes decimated major commercial hubs like Florence, Venice, and Barcelona, cutting populations in half and triggering steep economic contraction, bank failures, and urban labor revolts such as the Florentine Ciompi uprising. In Iberia, demographic collapse temporarily stalled the Reconquista and intensified social friction, culminating in the anti-Jewish pogroms of 1391. Yet, paradoxically, the concentration of surviving capital and questioning of traditional scholastic certainties sparked the early Italian Renaissance; humanist scholars like Petrarch and Boccaccio revived classical antiquity, while advancements in double-entry bookkeeping, maritime cartography, and early Renaissance art transformed European cultural and economic life.
+        see_also:
+          - text: "Ciompi revolt on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Ciompi_revolt"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 冰期的反例：在主要政权衰落的同时，边缘地区文明的兴盛
+      - title: "Rise of Lithuania"
+        subtitle: "Eastern Europe"
+        location: [54.69, 25.28]
+        body: |
+          While much of Eastern Europe remained subjugated under the Mongol Golden Horde, the Grand Duchy of Lithuania exploited the regional power vacuum to expand rapidly from the Baltic to the Black Sea. Although cooler temperatures and intermittent famines strained northern agriculture, Lithuania's vast forested terrain and lower urban density initially buffered it from the worst demographic shocks of the Black Death compared to Western Europe. Under Grand Dukes Gediminas, Algirdas, and Vytautas, the pagan state absorbed weakened Rus’ principalities, halting Teutonic expansion and emerging as Europe's largest territorial polity before converting to Catholicism through the 1386 Union of Krewo with Poland. Culturally, Lithuania developed a unique multi-ethnic synthesis where Ruthenian served as the administrative chancery language, fostering Orthodox and Catholic manuscript traditions, fortified brick architecture, and resilient frontier governance.
+        see_also:
+          - text: "Grand Duchy of Lithuania on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Grand_Duchy_of_Lithuania"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 冰期的反例：在主要政权衰落的同时，边缘地区文明的兴盛
+      - title: "Rise of the Ottoman Empire"
+        subtitle: "Balkans & Asia Minor"
+        location: [40.18, 29.06]
+        media:
+          type: image
+          url: "assets/sample-sunset.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          Amidst the fragmentation of the Byzantine Empire and the Anatolian Seljuk successor states, the Ottoman beylik emerged in northwestern Anatolia and expanded explosively into the Balkans. Climatic instability, severe droughts, and the devastation of the Black Death—which struck Constantinople and the Aegean coast in 1347—crippled Byzantine and Balkan agrarian economies and depleted their defensive manpower. Capitalizing on this demographic and political collapse, the Ottomans crossed into Europe in the 1350s, subjugating Bulgaria, Serbia, and much of Greece through superior military organization, including the newly formed Janissary corps. While constant warfare disrupted rural agriculture, the early Ottomans invested heavily in urban infrastructure, establishing madrasas, hospitals, and early Ottoman mosques in Bursa and Edirne that blended Byzantine, Persian, and Turkic architectural and scholarly traditions.
+        see_also:
+          - text: "Rise of the Ottoman Empire on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Rise_of_the_Ottoman_Empire"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: （冰期的反例：在主要政权衰落的同时，边缘地区文明的兴盛）对于波斯/两河流域文明的极大破坏。
+      - title: "Scourge from Central Asia"
+        subtitle: "Timurid Empire - Iranian Plateau, Central Asia & Fertile Crescent"
+        location: [39.65, 66.96]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/samarkand/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Following the collapse of the Mongol Ilkhanate, the Iranian Plateau, Mesopotamia, and Central Asia suffered catastrophic demographic and ecological devastation under the conquests of Timur (Tamerlane) in the late 14th century. The region had already been severely depopulated by the Black Death in the 1340s and strained by colder, more arid climatic conditions that undermined fragile oasis and canal agriculture. Timur's relentless military campaigns razed major cities—including Baghdad, Damascus, Isfahan, and Delhi—massacring populations and destroying ancient qanat and Mesopotamian irrigation systems, permanently crippling rural productivity across the Fertile Crescent. Paradoxically, by forcibly deporting artisans and scholars to his capital at Samarkand, Timur catalyzed the Timurid Renaissance, sparking remarkable achievements in Persian miniature painting, monumental turquoise-tiled architecture, historiography, and mathematical astronomy later epitomized by Ulugh Beg.
+        see_also:
+          - text: "Timurid Empire on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Timurid_Empire"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Decline of the Mamluks"
+        subtitle: "Egypt"
+        location: [30.04, 31.24]
+        body: |
+          Entering the 14th century, the Mamluk Sultanate transitioned from its golden age into a prolonged era of demographic contraction, economic stagnation, and political instability. Erratic climatic patterns associated with the early Little Ice Age disrupted East African monsoon rainfall, causing frequent low-Nile droughts alternating with destructive floods that devastated Egyptian grain yields. When the Black Death struck Cairo in 1347–1349, it killed roughly a third to forty percent of the population, triggering an acute agrarian labor shortage, the collapse of vital irrigation maintenance, and repeated plague recurrences every decade. Diminishing agricultural tax revenues fractured Mamluk military cohesion and spurred currency debasement, while state monopolies crippled local artisanal industries.
+        see_also:
+          - text: "Mamluk Sultanate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Mamluk_Sultanate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Solidification of Disunification"
+        subtitle: "Maghreb"
+        location: [34.03, -5.0]
+        media:
+          type: image
+          url: "assets/sample-small.png"
+          credit: "Sample small PNG image"
+          caption: "Small image (200 x 150) is not stretched, so it stays sharp."
+        body: |
+          During the 14th century, the Maghreb remained permanently fractured among three rival dynasties—the Marinids of Morocco, the Zayyanids of Algeria, and the Hafsids of Tunisia—unable to replicate the imperial unity of the Almohads. Increasing climatic cooling and aridification pushed nomadic Arab Bedouin tribes northward into coastal agricultural zones, eroding sedentary farming and reducing state tax bases. The arrival of the Black Death in 1348 devastated coastal cities like Tunis and Fez, killing prominent scholars and further depleting urban populations already strained by recurrent famines and internecine warfare. As trans-Saharan trade routes began shifting eastward toward Egypt, Maghrebi coastal states increasingly turned to maritime corsairing.
+        see_also:
+          - text: "Marinid Sultanate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Marinid_Sultanate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Red Turban Revolts and The Collapse of Yuan"
+        subtitle: "China & Eastern Steppes"
+        location: [34.0, 116.0]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          The Mongol-led Yuan Dynasty disintegrated amidst an unprecedented convergence of climatic disasters, epidemiological catastrophe, and mass rebellion. The onset of the Little Ice Age brought severe cold spells, prolonged droughts, and catastrophic flooding along the Yellow River in the 1340s, displacing millions of peasants while hyperinflation wrecked the paper currency system. Simultaneously, outbreaks of plague—originating in the Eurasian interior—ravaged densely populated provinces, further destabilizing society. Driven by millenarian White Lotus ideology and desperate famine, the Red Turban Rebellions erupted across China in 1351, culminating in Zhu Yuanzhang expelling the Mongols to the northern steppes and founding the Ming Dynasty in 1368. Endured warfare, plagues, floods and famines were believed to have decimated the population of the North China Plain and reduced the total population of all China by a third.
+        see_also:
+          - text: "Red Turban Rebellions on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Red_Turban_Rebellions"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Collapse of the Golden Horde"
+        subtitle: "Western Steppes"
+        location: [47.15, 47.45]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/golden-horde/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Across the Pontic-Caspian steppes, the Golden Horde fractured from a dominant Eurasian superpower into competing, impoverished successor khanates. Cooler temperatures and harsh winters during the early Little Ice Age degraded steppe pasturelands, triggering livestock mortality and economic stress among nomadic pastoralists. The Black Death, which erupted in the Horde's territories in the mid-1340s and spread via Silk Road commerce, decimated urban trading hubs like Sarai and Tana, severely disrupting the lucrative trans-Eurasian trade networks that funded the khans. This demographic and economic shock precipitated the "Great Troubles" (1359–1380)—a violent twenty-year succession crisis—followed by Timur's devastating invasions in the 1390s that destroyed the Horde's commercial cities. Amidst this decline, Islam solidified as the dominant cultural force across the western steppes, fostering Kipchak-Turkic literary traditions and Islamic architecture before political authority fragmented permanently.
+        see_also:
+          - text: "Golden Horde on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Golden_Horde"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Decline of Khmer"
+        subtitle: "Southeast Asia"
+        location: [13.41, 103.87]
+        media:
+          type: youtube
+          url: "https://youtu.be/jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          During the 14th century, the once-mighty Khmer Empire entered a terminal decline, abandoning its monumental capital at Angkor as regional power shifted toward the emerging Thai kingdom of Ayutthaya. Paleoclimatic evidence reveals that the breakdown of the Medieval Warm Period ushered in severe, multidecadal megadroughts punctuated by violent, erratic monsoon deluges. Angkor's vast, hyper-specialized hydraulic network of barays and canals silted up during droughts and suffered catastrophic structural breaches during intense floods, causing systemic agricultural collapse and famine. Compounded by the disruption of regional maritime trade—potentially linked to broader Eurasian plague shocks—and relentless Ayutthayan military incursions culminating in the sack of Angkor in 1431, the population migrated southward toward the Mekong Delta. Culturally, the era saw the decline of Sanskrit state Hinduism and monumental stone temple-building in favor of Theravada Buddhism and wooden monastic architecture.
+        see_also:
+          - text: "Angkor on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Angkor"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Fragmentation of the Delhi Sultanate"
+        subtitle: "India"
+        location: [28.61, 77.21]
+        body: |
+          Entering the 14th century, the Indian subcontinent shifted from rapid imperial expansion under the early Tughlaq dynasty into severe demographic, ecological, and political fragmentation. The onset of the early Little Ice Age disrupted Indian Ocean monsoon patterns, triggering prolonged, devastating famines across northern India—most notably the catastrophic Doab famine of the 1330s—which crippled agrarian tax revenues and sparked widespread peasant rebellions. Simultaneously, the Black Death struck the sultanate's armies and urban centers in the mid-1340s, depleting military manpower and accelerating the secession of provincial governors into independent regional powers, including the Bahmani Sultanate and the Vijayanagara Empire in the Deccan. This terminal decline culminated in Timur's brutal invasion and sack of Delhi in 1398, which shattered central authority.
+        see_also:
+          - text: "Delhi Sultanate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Rift Valley Wars & Plagues"
+        subtitle: "Horn of Africa"
+        location: [10.0, 40.0]
+        media:
+          type: image
+          url: "assets/sample-map.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          Entering the 14th century, the Horn of Africa shifted from relative stability into a period of escalating ecological strain, epidemiological shock, and protracted religious-territorial warfare. The onset of the early Little Ice Age disrupted the Intertropical Convergence Zone, triggering erratic rainy seasons and severe droughts across the lowlands and highlands—recorded in Ethiopian royal chronicles as devastating famines and locust plagues. Resource scarcity intensified competition over fertile agricultural lands and lucrative Red Sea trade corridors, igniting decades of brutal conflict between the expanding Christian Solomonic Empire under Amda Seyon I and the neighboring Muslim Sultanate of Ifat. Simultaneously, the Black Death penetrated the Horn via Red Sea maritime networks in the late 1340s, decimated urban ports and highland monasteries, and temporarily crippled agrarian production.
+        see_also:
+          - text: "Amda Seyon I on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Amda_Seyon_I"
+        references:
+          - "Project research notes (testdata.txt)"
+
+  # ===================================================================
+  - name: "Middle Little Ice Age"
+    years: "1560 - 1630"
+    description: "The Grindelwald Fluctuation brought some of the coldest decades of the Little Ice Age. Harvest failures fed revolts, religious wars, and the fall of empires."
+    events:
+
+      - title: "Celali Revolts"
+        subtitle: "Asia Minor & Fertile Crescent"
+        location: [39.0, 35.0]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/anatolia/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          During the Grindelwald Fluctuation (~1560–1630), the Ottoman Empire's Anatolian and Syrian heartlands endured severe climatic shocks characterized by extreme freezing winters and prolonged, devastating droughts in the 1590s. Repeated crop failures and livestock epizootics shattered rural food security, triggering mass flight from the countryside and inflating grain prices. Displaced peasants, landless youths (levends), and demobilized, unpaid irregular soldiers from the Habsburg and Safavid wars coalesced into large armed bands, igniting the protracted Celali Revolts across Asia Minor and northern Syria. As rebels plundered agricultural estates and towns while the state resorted to brutal requisitions, vast swaths of Anatolia suffered severe depopulation and economic contraction, including a demographic disaster known as the "Great Flight".
+        see_also:
+          - text: "Celali rebellions on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Celali_rebellions"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "De-urbanisation of Spain"
+        subtitle: "Southern Europe"
+        location: [41.65, -4.72]
+        media:
+          type: image
+          url: "assets/sample-city.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          At the zenith of its global empire, Spain entered a profound demographic and economic downturn driven by climatic deterioration, imperial overstretch, and recurrent epidemics. Beginning in the late 16th century, erratic Mediterranean weather—alternating between severe droughts and torrential floods—repeatedly ruined Castilian grain and olive harvests, culminating in the catastrophic Atlantic Plague and famine of 1596–1602. Rural starvation drove desperate migrants into cities, while crushing taxation to fund foreign wars and the expulsion of the Moriscos in 1609 crippled artisanal manufacturing and agriculture. Consequently, Spain's interior cities suffered severe demographic collapse and de-urbanization, shifting economic gravity toward the periphery.
+        see_also:
+          - text: "Expulsion of the Moriscos on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Subjugation & Decline of Italy"
+        subtitle: "Southern Europe"
+        location: [45.46, 9.19]
+        body: |
+          Following the Italian Wars, most of the peninsula fell under direct or indirect Spanish Habsburg hegemony, initiating a period of political subjugation and relative economic stagnation. The sharper cooling of the late 16th century brought harsh winters, Alpine glacial advances, and recurrent harvest failures—most notably the severe Mediterranean famine of the 1590s—which forced northern Italian cities to rely on imported northern European grain. Competing against rising Atlantic maritime powers and burdened by rigid guild structures, Italian textile manufacturing and Mediterranean trade steadily contracted, a decline exacerbated by the devastating plague outbreaks of 1575–1577 and 1629–1631.
+        see_also:
+          - text: "Italian Wars on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Italian_Wars"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "French Religious Wars"
+        subtitle: "Western Europe"
+        location: [48.86, 2.35]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Between 1562 and 1598, France was torn apart by eight civil wars pitting Catholics against Protestant Huguenots, a conflict severely aggravated by acute climatic and socioeconomic stress. The onset of bitter winters and cold, wet summers in the 1560s and 1590s caused repeated grain harvest failures, sky-rocketing bread prices, and widespread malnutrition across the kingdom. Economic desperation heightened confessional fanaticism; starving urban mobs and impoverished nobles frequently blamed religious minorities for divine displeasure, fueling atrocities such as the St. Bartholomew's Day Massacre and peasant uprisings (Croquants) against predatory armies and punitive royal taxes. Only with the Edict of Nantes in 1598 did Henry IV restore domestic peace and agrarian recovery, while the era's turmoil stimulated incisive political philosophy and skeptical humanism exemplified by Jean Bodin and Michel de Montaigne.
+        see_also:
+          - text: "French Wars of Religion on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/French_Wars_of_Religion"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 反例：英国在气候恶化情况下，出现中央政权权力的上升。
+      - title: "English Age of Absolutism"
+        subtitle: "Western Europe"
+        location: [51.51, -0.13]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          Under the late Tudor and early Stuart monarchs, England consolidated centralized state power amid severe ecological strain and mounting socio-political friction. Harsh winters and wet summers during the 1590s triggered four consecutive harvest failures (1594–1597), producing famine, soaring inflation, vagrancy, and localized food riots. To prevent rebellion, the Tudor state enacted the Elizabethan Poor Laws, expanding central bureaucratic control over parishes, while agrarian distress accelerated land enclosures and overseas colonization. As James I and Charles I subsequently asserted divine-right absolutism and levied unparliamentary taxes during continued climatic cooling in the 1620s, economic grievances fused with Puritan religious dissent, laying the groundwork for the English Civil War. Amidst these tensions, England experienced an extraordinary cultural florescence, highlighted by William Shakespeare, Francis Bacon's empirical scientific method, and early English maritime expansion.
+        see_also:
+          - text: "Elizabethan Poor Law on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Elizabethan_Poor_Law"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Eighty Years Wars"
+        subtitle: "Western Europe"
+        location: [52.16, 4.49]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/low-countries/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          In the Low Countries, Protestant resistance to Spanish Habsburg centralization and taxation erupted into the Eighty Years' War (1568–1648), a struggle deeply intertwined with the harsh realities of the Little Ice Age. Severe winter freezes—famously depicted in Pieter Bruegel the Elder's winter landscapes—and catastrophic North Sea storm surges, such as the All Saints' Flood of 1570, devastated coastal agriculture and triggered acute food shortages in the mid-1560s. Widespread hunger and unemployment directly ignited the Beeldenstorm iconoclastic riots of 1566, propelling the northern provinces into open revolt. Remarkably, the newly formed Dutch Republic adapted dynamically to climatic adversity: leveraging wind-powered land reclamation, commercial shipping, and Baltic grain imports, the northern Netherlands escaped stagnation to launch the Dutch Golden Age of global trade, painting, and optical science.
+        see_also:
+          - text: "Eighty Years' War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Eighty_Years%27_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Religious Reformation & Wars"
+        subtitle: "Central Europe"
+        location: [50.1, 10.5]
+        media:
+          type: image
+          url: "assets/sample-diagram.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          Across the Holy Roman Empire and Central Europe, the fragile confessional peace established by the Peace of Augsburg (1555) unraveled into catastrophic religious warfare as the region entered the coldest phase of the Little Ice Age. Between 1560 and 1630, advancing Alpine glaciers, bitterly cold winters, and cool, sodden summers severely shortened growing seasons across Germany, Bohemia, and the Alpine lands. Repeated harvest failures—most acutely in the 1570s, 1590s, and 1620s—decimated grain and viticulture yields, driving up food prices, depressing real wages, and creating widespread rural impoverishment. In this atmosphere of existential anxiety, populations sought scapegoats for perceived divine wrath, triggering devastating waves of witch trials across Central Europe and sharpening militant hostility between Catholic, Lutheran, and Calvinist factions.
+
+          Socioeconomic desperation directly fueled political radicalization, culminating in the Bohemian Revolt of 1618 and the outbreak of the Thirty Years' War. As massive mercenary armies marched across Central Europe, scorched-earth tactics, forced requisitions, and billeting interacted lethally with climate-induced crop failures and epidemic typhus and plague. Entire regions of Germany and Bohemia lost a third to half of their populations, suffering widespread village abandonment and economic collapse.
+        see_also:
+          - text: "Thirty Years' War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 冰期的反例：在主要政权衰落的同时，边缘地区文明的兴盛
+      - title: "Rise of Sweden"
+        subtitle: "Northern Europe"
+        location: [59.33, 18.07]
+        body: |
+          Situated at the northern edge of European agriculture, Scandinavia suffered intensely from the cooling of the Grindelwald Fluctuation, which shortened growing seasons, froze Baltic ports, and triggered severe famines across Sweden and Finland in the 1590s and early 1600s. Facing acute domestic resource scarcity and a shrinking agrarian tax base, the Vasa monarchy aggressively pursued external expansion to secure control over lucrative Baltic trade tolls and fertile coastal provinces. Through radical administrative centralization, iron and copper mining mobilization, and innovative military reforms under Gustavus Adolphus, Sweden transformed from a peripheral kingdom into a dominant European great power. Projecting force into Livonia, Prussia, and the Thirty Years' War in Germany, Sweden financed its empire through war contributions and Baltic customs, while establishing universities and fostering early Nordic cartography and natural science.
+        see_also:
+          - text: "Swedish Empire on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Swedish_Empire"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Deluge"
+        subtitle: "Central & Eastern Europe"
+        location: [52.23, 21.01]
+        media:
+          type: image
+          url: "assets/sample-sunset.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          Following its 16th-century and early 17th-century Golden Age, the Polish-Lithuanian Commonwealth plunged into a devastating mid-17th-century crisis known as "The Deluge," prefigured by mounting climatic and social strains from the Little Ice Age. Shorter growing seasons, harsh winters, and erratic floods increasingly undermined grain yields across the Vistula and Dnieper basins, prompting the Polish nobility (szlachta) to intensify serfdom and extract heavier labor dues from peasants to maintain lucrative Baltic grain exports. This acute socioeconomic pressure fueled violent Cossack and peasant resentment in Ukraine, which erupted in the Khmelnytsky Uprising of 1648. The ensuing power vacuum invited simultaneous invasions by Sweden and Russia, resulting in catastrophic warfare, famine, and plague that killed roughly a third of the Commonwealth's population and shattered its urban economy, permanently crippling the state.
+        see_also:
+          - text: "Deluge (history) on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Deluge_(history)"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "De-Magyarisation of Pannonia"
+        subtitle: "Central Europe"
+        location: [47.5, 19.04]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          Divided between Habsburg Royal Hungary, Ottoman-occupied central Hungary, and the autonomous Principality of Transylvania, the Pannonian Basin suffered severe demographic collapse and ethnic transformation during the Little Ice Age. Continuous frontier warfare during the Long Turkish War (1593–1606) coincided with freezing winters, spring floods, and summer droughts that devastated Pannonian agriculture and decimated livestock herds. Because the fertile central plains formed the primary theater of military campaigns and punitive taxation by both empires, sedentary ethnic Magyar villages were disproportionately destroyed or abandoned, reducing vast tracts of arable land to marshy pasture. To repopulate the devastated frontier and secure border defenses, both Habsburg and Ottoman authorities settled Serb, Romanian, Slovak, and German communities in the depopulated zones, permanently altering the region's ethnic composition while fostering distinct Hungarian Protestant and Baroque literary traditions.
+        see_also:
+          - text: "Long Turkish War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Long_Turkish_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Time of Troubles"
+        subtitle: "Eastern Europe"
+        location: [55.75, 37.62]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/moscow/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          At the turn of the 17th century, the Tsardom of Russia descended into the "Time of Troubles" (1598–1613), a period of dynastic collapse, civil war, and foreign intervention directly triggered by a catastrophic climatic shock. Following the extinction of the Rurikid dynasty, the massive 1600 eruption of Peru's Huaynaputina volcano injected sulfate aerosols into the stratosphere, causing unseasonably freezing summers and early autumn frosts across Russia from 1601 to 1603. Total crop failures produced the worst famine in Russian history, killing roughly a third of the population—up to two million people—and triggering cannibalism, banditry, and mass serf flight. Desperate social upheaval fueled the rise of royal pretenders ("False Dmitrys"), peasant rebellions led by Ivan Bolotnikov, and Polish-Swedish invasions, before national mobilization installed the Romanov dynasty in 1613 and restored autocratic order.
+        see_also:
+          - text: "Time of Troubles on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Time_of_Troubles"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Fall of Ming"
+        subtitle: "China"
+        location: [39.9, 116.4]
+        media:
+          type: youtube
+          url: "https://youtu.be/jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Entering the late 16th and early 17th centuries, the Ming Dynasty experienced severe ecological and socioeconomic destabilization as the Little Ice Age brought unprecedented cold spells, erratic monsoons, and catastrophic droughts across northern China. Freezing temperatures shortened growing seasons and desiccated the Yellow River basin, triggering recurrent famines—most devastatingly the Chongzhen droughts of the late 1620s and 1630s—accompanied by locust plagues and virulent epidemics. Strained by silver import disruptions and costly military campaigns against Jurchen (Manchu) forces in Liaodong, the cash-strapped Ming court raised agrarian taxes just as peasants faced starvation. Desperate rural populations and unpaid postal workers rose in massive rebellions led by Li Zicheng and Zhang Xianzhong, capturing Beijing in 1644 and paving the way for the Manchu Qing conquest.
+        see_also:
+          - text: "Transition from Ming to Qing on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Manchurian Conquest of Mongolia"
+        subtitle: "Eastern Steppes"
+        location: [44.0, 114.0]
+        body: |
+          Across the Mongolian plateau, the sharp cooling and aridification of the Little Ice Age severely degraded steppe pasturelands, triggering frequent zud (catastrophic winter freezes) that decimated livestock herds. Facing acute pastoral scarcity and internal political fragmentation among rival Chinggisid khans, Mongol tribes increasingly raided northern Ming borderlands or competed fiercely over diminishing grazing territories. Capitalizing on Mongol disunity and ecological vulnerability, Nurhaci and Hong Taiji unified the Jurchen tribes in the forested river valleys of Manchuria—where mixed agriculture and hunting buffered against pure steppe volatility—and formed the Manchu state. Through strategic marital alliances, Tibetan Buddhist patronage, and decisive military campaigns, the Manchus gradually subjugated the majority of the Mongolian tribes in the following decades.
+        see_also:
+          - text: "Nurhaci on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Nurhaci"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Fall of Tatar Khanates"
+        subtitle: "Western Steppes"
+        location: [55.8, 49.1]
+        media:
+          type: image
+          url: "assets/sample-portrait.jpg"
+          # Optional: "cover" fills the box and crops the edges. Default is "contain".
+          fit: cover
+          credit: "Sample tall JPG image"
+          caption: "Same tall image with fit: cover - it fills the box and the top and bottom are cropped."
+        body: |
+          Following the disintegration of the Golden Horde, the successor Tatar khanates of Kazan, Astrakhan, Sibir, and Crimea faced mounting ecological and geopolitical pressures during the mid-Little Ice Age. Harsher winters and recurring droughts across the Pontic-Caspian and Siberian steppes periodically devastated nomadic herds, undermining the pastoral economies of the Nogai Horde and Crimean Tatars and intensifying their reliance on slave raiding into Slavic lands for economic survival. Exploiting nomadic fragmentation and climatic distress, the expanding Tsardom of Russia pushed southward and eastward using gunpowder armies, fortified defensive lines (Zasechnaya cherta), and Cossack auxiliaries. Russia annexed Kazan (1552), Astrakhan (1556), and the Khanate of Sibir by the end of the 16th century, permanently reversing centuries of steppe dominance over Eastern Europe while integrating vast Eurasian trade networks.
+        see_also:
+          - text: "Khanate of Kazan on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Khanate_of_Kazan"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Crisis of Ethiopia"
+        subtitle: "Horn of Africa"
+        location: [12.6, 37.47]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/gondar/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          During the late 16th and early 17th centuries, the Solomonic Empire of Ethiopia endured severe ecological stress, demographic displacement, and violent religious civil war. Paleoclimatic shifts associated with the Little Ice Age disrupted the Intertropical Convergence Zone, causing erratic rainy seasons and severe droughts across the Horn of Africa. Agrarian scarcity and grazing pressures accelerated the northward migrations of pastoralist Oromo groups into the weakened Christian highlands, forcing the Solomonic state to relocate its political center northward toward Lake Tana. Simultaneously, Emperor Susenyos's conversion to Roman Catholicism in the 1620s sparked fierce rebellion among the Ethiopian Orthodox clergy and peasantry, resulting in bloody civil wars that killed tens of thousands before traditional Orthodoxy was restored under Fasilides, who founded the fortified capital of Gondar.
+        see_also:
+          - text: "Susenyos I on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Susenyos_I"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Collapse of the Saadi Sultanate"
+        subtitle: "North Africa"
+        location: [31.63, -8.0]
+        body: |
+          After reaching its zenith by conquering the Songhai Empire across the Sahara in 1591, Morocco's Saadi Sultanate plunged into prolonged anarchy following the death of Ahmad al-Mansur in 1603. The late 16th and early 17th centuries brought severe climatic volatility to North Africa, marked by recurrent multi-year droughts, locust swarms, and devastating plague outbreaks (notably in 1597–1608) that decimated rural populations and crippled irrigated sugar cane agriculture. As trans-Saharan gold revenues dwindled and famine sparked tribal uprisings, the sultanate fractured into rival warring factions in Marrakech and Fez, autonomous Sufi zawiya principalities, and independent maritime corsair republics like Salé, leaving coastal enclaves vulnerable to European encroachment until the rise of the Alaouite dynasty.
+        see_also:
+          - text: "Saadi Sultanate on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Saadi_Sultanate"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Late Sengoku Crisis & Imjin War"
+        subtitle: "Japan"
+        location: [34.69, 135.5]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          In late-16th-century Japan, the culmination of the Sengoku ("Warring States") period coincided with pronounced Little Ice Age cooling, frequent crop failures, and destructive seismic events. Repeated famines during the Tenshō era (1570s–1580s) destabilized rural villages and fueled fierce competition among regional daimyō warlords over fertile rice plains, accelerating the violent military unification of the archipelago under Oda Nobunaga, Toyotomi Hideyoshi, and Tokugawa Ieyasu. Seeking to absorb domestic warrior restlessness and secure continental resources amid agrarian strain, Hideyoshi launched massive invasions of Korea (the Imjin War, 1592–1598), devastating the Korean peninsula through warfare and famine while severely draining Ming China's treasury. Following Tokugawa consolidation in 1603, Japan imposed strict maritime seclusion (sakoku) and intensive forest and irrigation management to weather subsequent climatic shocks.
+        see_also:
+          - text: "Imjin War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Imjin_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      # Author note: 可删 (this event can be removed)
+      - title: "Crisis of the Toungoo Empire"
+        subtitle: "Southeast Asia"
+        location: [17.33, 96.48]
+        media:
+          type: image
+          url: "assets/sample-map.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          Across mainland Southeast Asia, the late 16th century witnessed the dramatic collapse of the First Toungoo Empire of Burma, which had briefly unified much of the region. Paleoclimatic tree-ring records reveal that the 1590s brought one of the most severe megadroughts in Southeast Asian history, disrupting the monsoon cycle across the Irrawaddy and Chao Phraya basins. Catastrophic rice harvest failures triggered widespread starvation, mass peasant flight, and acute manpower shortages that crippled royal corvée armies. Compounded by overextended military campaigns against Ayutthaya (Siam), the drought-stricken Toungoo state imploded in 1599 as Pegu was sacked and burned, ushering in decades of regional fragmentation and demographic recovery across mainland Southeast Asia.
+        see_also:
+          - text: "Toungoo dynasty on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Toungoo_dynasty"
+        references:
+          - "Project research notes (testdata.txt)"
+
+  # ===================================================================
+  - name: "Late Little Ice Age"
+    years: "1656 - 1715"
+    description: "The Maunder Minimum: the coldest and longest low point of the Little Ice Age. Great frosts and famines shook states from France to Japan."
+    events:
+
+      - title: "The Fronde & Absolutist Consolidation"
+        subtitle: "Western Europe"
+        location: [48.86, 2.35]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/fronde/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          During the Maunder Minimum (~1645–1715)—the coldest, most prolonged trough of the Little Ice Age—France and Western Europe endured bitterly freezing winters, shortened growing seasons, and catastrophic harvest failures. The severe cold snaps of the late 1640s and early 1650s triggered acute bread shortages and rural starvation, directly fueling the Fronde civil wars (1648–1653) as peasants, urban mobs, and nobles revolted against crushing royal war taxes. Later, the "Great Frost" of 1709 froze rivers, shattered fruit trees, and killed roughly 600,000 people in France alone, crippling Louis XIV's armies during the War of the Spanish Succession. Despite pervasive agrarian misery and incessant European warfare, this crisis spurred centralized state administration, agricultural modernization in England and the Dutch Republic, and the flourishing of the Scientific Revolution and French Classicism.
+        see_also:
+          - text: "The Fronde on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/The_Fronde"
+          - text: "Maunder Minimum on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Maunder_Minimum"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Great Northern War & Collapse of the Swedish Empire"
+        subtitle: "Northern Europe"
+        location: [59.33, 18.07]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Situated at the northern edge of European agriculture, Scandinavia suffered devastating ecological shocks during the Maunder Minimum, culminating in the catastrophic Great Famine of 1695–1697. Unseasonably freezing springs and early autumn frosts ruined consecutive grain harvests across Sweden, Finland, and Estonia, killing roughly a third of Finland's population and a quarter of Estonia's through starvation and typhus. This severe demographic and agrarian collapse hollowed out the Swedish Empire's domestic resource base and military manpower just as a hostile coalition of Russia, Denmark-Norway, and Poland-Saxony launched the Great Northern War (1700–1721). Unable to sustain protracted continental campaigns from an impoverished, frozen homeland, Sweden suffered decisive defeat at Poltava (1709), permanently ending its status as a European great power.
+        see_also:
+          - text: "Great Northern War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Great_Northern_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "War of the Holy League & Ottoman Retreat"
+        subtitle: "Central Europe & Balkans"
+        location: [48.21, 16.37]
+        body: |
+          Across Central Europe and the Balkans, the Maunder Minimum brought brutal winters, frozen rivers, and erratic summer droughts that severely strained military logistics and rural populations. During the Great Turkish War (1683–1699), extreme winter freezes and recurrent harvest failures devastated Danubian agriculture, triggering widespread peasant flight, banditry, and acute supply crises for both Habsburg and Ottoman armies. Following the failed Ottoman siege of Vienna in 1683, fiscal exhaustion, grain shortages, and janissary mutinies—culminating in the deposition of Sultan Mehmed IV—crippled Ottoman defensive capabilities, enabling the Habsburg-led Holy League to conquer Hungary and Transylvania under the Treaty of Karlowitz (1699). Amidst the protracted frontier devastation, Baroque reconstruction revitalized Central European cities, while early empirical meteorology and military engineering advanced rapidly.
+        see_also:
+          - text: "Great Turkish War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Great_Turkish_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Petrine Reforms & Great Famine"
+        subtitle: "Eastern Europe"
+        location: [59.94, 30.31]
+        media:
+          type: image
+          url: "assets/sample-diagram.png"
+          credit: "Sample PNG image"
+          caption: "Sample PNG image - not related to this event."
+        body: |
+          In Eastern Europe, the Tsardom of Russia experienced extreme climatic volatility during the Maunder Minimum, marked by severe frosts, summer droughts, and locust plagues that repeatedly ruined rye and oat harvests. The harsh winters and crop failures of the 1690s and early 1700s—particularly the freezing years of 1708–1709—inflicted immense suffering on the peasantry and severely tested supply lines during Tsar Peter the Great's campaigns against Sweden. To overcome Russia's ecological and economic vulnerabilities and secure ice-free maritime trade, Peter enforced sweeping, coercive Westernizing reforms, heavy poll taxes, and mass serf conscription to build St. Petersburg and a modern navy. While triggering violent Cossack and peasant uprisings such as the Bulavin Rebellion, these state-driven transformations propelled Russia's emergence as a dominant Eurasian empire and inaugurated Russian secular science and print culture.
+        see_also:
+          - text: "Government reforms of Peter the Great on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Government_reforms_of_Peter_the_Great"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Kangxi Depression & Qing Consolidation"
+        subtitle: "China & Eastern Steppes"
+        location: [39.9, 116.4]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          Following the fall of the Ming, the early Qing Dynasty under the Kangxi Emperor weathered the coldest decades of the Maunder Minimum, known to economic historians as the "Kangxi Depression." Between the 1660s and 1690s, severe cold spells froze major waterways like the Grand Canal and Lake Tai, ruined citrus and rice harvests across southern China, and triggered recurrent droughts and floods in the north. Combined with the Qing coastal evacuation policies against Ming loyalists in Taiwan, deflation and agrarian distress caused widespread rural impoverishment and localized unrest. Simultaneously, catastrophic zud winter freezes on the Mongolian steppe devastated livestock herds, driving the Zunghar Mongols under Galdan Boshugtu Khan to invade Khalkha Mongolia and clash directly with the Qing. Through effective granary relief, tax remissions, and decisive military campaigns, the Kangxi court stabilized the empire, ushering in an era of classical scholarship, cartography, and flourishing porcelain and literary arts.
+        see_also:
+          - text: "Kangxi Emperor on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Kangxi_Emperor"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Genroku Famines"
+        subtitle: "Japan"
+        location: [35.68, 139.69]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/edo/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Under the Tokugawa shogunate, Japan experienced sharp climatic cooling during the Maunder Minimum, bringing harsh winters, cool, rainy summers, and recurrent crop failures across the archipelago. Severe famines in the 1670s and the Genroku era (1690s)—compounded by destructive earthquakes and the 1707 eruption of Mount Fuji—strained the rice-based kokudaka tax system, impoverishing rural villages and sparking localized peasant protests (ikki) as urban merchant classes prospered at the expense of debt-ridden samurai. Isolated from foreign trade by sakoku policies, the shogunate responded to ecological limits through intensive forest conservation, irrigation expansion, and agricultural treatises (nōsho) that improved crop resilience.
+        see_also:
+          - text: "Genroku on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Genroku"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Deccan Wars & Mughal Overextension"
+        subtitle: "Indian Subcontinent"
+        location: [19.88, 75.34]
+        media:
+          type: image
+          url: "assets/sample-city.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          During the reign of Emperor Aurangzeb, the Mughal Empire reached its greatest territorial extent even as climatic anomalies associated with the Maunder Minimum undermined its agrarian foundations. Disruptions to the Indian Ocean monsoon cycle triggered severe, multi-year droughts and famines across the Deccan and northern India—most devastatingly in the 1680s and 1702–1704, which killed over two million people and decimated livestock. Simultaneously, Aurangzeb waged decades of exhausting, scorched-earth warfare against the Maratha Confederacy in the drought-stricken Deccan. The lethal combination of monsoon failure, military devastation, and punitive land taxes shattered the Mughal jagirdari agrarian revenue system, fueling widespread peasant and Jat, Sikh, and Maratha rebellions that fractured imperial authority after 1707.
+        see_also:
+          - text: "Mughal–Maratha Wars on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Mughal%E2%80%93Maratha_Wars"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Zambezi & Nile Droughts"
+        subtitle: "Horn of Africa - Gondarine Isolation & Oromo Expansion"
+        location: [12.6, 37.47]
+        body: |
+          Across the Horn of Africa, the Maunder Minimum corresponded with pronounced aridification and erratic seasonal rainfall as the Intertropical Convergence Zone shifted southward. Chronic droughts and drastically reduced Blue Nile discharges—recorded in both Ethiopian chronicles and Egyptian nilometers—triggered severe famines, livestock epidemics, and locust plagues across the Ethiopian Highlands in the late 17th century. Diminishing agrarian surpluses weakened central imperial authority in the newly established capital of Gondar, accelerating the autonomy of regional warlords and facilitating further pastoralist Oromo integration and settlement across central Ethiopia. Simultaneously, Red Sea trade contracted amid regional instability, turning the Solomonic monarchy increasingly inward.
+        see_also:
+          - text: "Gondarine period on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Gondarine_period"
+        references:
+          - "Project research notes (testdata.txt)"
+
+  # ===================================================================
+  - name: "End of Little Ice Age"
+    years: "1790 - 1830"
+    description: "The Dalton Minimum and the 1815 Tambora eruption (the \"Year Without a Summer\") brought a last wave of cold, famine, and revolution."
+    events:
+
+      - title: "French Revolution & Napoleonic Wars"
+        subtitle: "Western Europe"
+        location: [48.86, 2.35]
+        media:
+          type: youtube
+          url: "https://youtu.be/jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          During the Dalton Minimum (~1790–1830), Western Europe experienced sharp climatic cooling and extreme weather volatility that directly catalyzed political upheaval. Severe winters and summer hailstorms in 1788 ruined French grain harvests, triggering sky-rocketing bread prices and urban starvation that ignited the French Revolution of 1789 and fueled the later radicalization of different political factions in the revolutionary republic which resulted in the later turmoil and violence. Climatic stress peaked following the massive 1815 eruption of Mount Tambora, which produced the "Year Without a Summer" in 1816; relentless cold and rain caused catastrophic crop failures, typhus outbreaks, and bread riots across post-Napoleonic France, Britain, and the Low Countries.
+        see_also:
+          - text: "Year Without a Summer on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+          - text: "Dalton Minimum on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Dalton_Minimum"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Revolutions of 1820–1821 & Greek Independence"
+        subtitle: "Southern Europe & Balkans"
+        location: [37.5, 22.4]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/peloponnese/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          Following the 1815 Tambora eruption and the devastating subsistence crisis of 1816–1817, Southern Europe and the Balkans became epicenters of revolutionary turmoil in 1820–1821. Severe cold snaps, summer droughts, and harvest failures across the Mediterranean basin inflated grain prices, depressed artisanal wages, and triggered widespread rural banditry and typhus epidemics in Spain, Italy, and Ottoman Greece. In 1820–1821, acute economic distress fused with liberal constitutionalism and nationalism, igniting military revolts in Spain and Naples alongside the Greek War of Independence against Ottoman rule. In the Peloponnese, years of agrarian hardship and punitive Ottoman taxation propelled desperate peasants and local notables into armed insurrection, ultimately securing Greek statehood through Great Power intervention.
+        see_also:
+          - text: "Greek War of Independence on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Germanic Economic Crisis & Romantic Nationalism"
+        subtitle: "Central Europe"
+        location: [50.93, 11.59]
+        media:
+          type: image
+          url: "assets/sample-chart.svg"
+          credit: "Sample chart"
+          caption: "Sample chart - not real data."
+        body: |
+          Central Europe suffered acutely during the Dalton Minimum, particularly in the wake of the 1816 "Year Without a Summer," which struck Germany, Switzerland, and the Habsburg lands while they were still recovering from the devastation of the Napoleonic Wars. Unseasonable summer snows, torrential rains, and freezing temperatures wiped out grain and potato harvests across the Rhine and Danube basins, triggering Europe's last great subsistence famine, mass emigration to the Americas, and the anti-Jewish Hep-Hep riots of 1819. Economic desperation and frustration over unfulfilled constitutional promises radicalized university students (Burschenschaften) and liberal reformers, prompting Prince Metternich's repressive Carlsbad Decrees.
+        see_also:
+          - text: "Carlsbad Decrees on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Carlsbad_Decrees"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Loss of Finland & Economic Contraction"
+        subtitle: "Northern Europe"
+        location: [60.17, 24.94]
+        body: |
+          Situated at the northern margin of European cultivation, Scandinavia endured severe climatic cooling during the Dalton Minimum, marked by bitter winters, late spring frosts, and frequent harvest failures in the 1790s, 1800s, and 1816–1817. Agrarian scarcity, combined with British naval blockades during the Napoleonic Wars, crippled maritime commerce and triggered widespread malnutrition and epidemic disease across Sweden, Norway, and Denmark. This acute resource strain weakened Sweden's ability to defend its eastern territories during the Finnish War of 1808–1809, resulting in the loss of Finland to the Russian Empire.
+        see_also:
+          - text: "Finnish War on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Finnish_War"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Napoleonic Invasion & Decembrist Revolt"
+        subtitle: "Eastern Europe"
+        location: [59.94, 30.31]
+        media:
+          type: video
+          url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          credit: "MDN Web Docs sample video (CC0)"
+          caption: "Sample video - not related to this event."
+        body: |
+          In Eastern Europe, the Russian Empire experienced harsh winters and erratic summer droughts during the Dalton Minimum that repeatedly strained its serf-based agrarian economy. The famously brutal winter of 1812—compounded by cooler global temperatures—decimated Napoleon's retreating Grande Armée, securing Russian military triumph, yet subsequent harvest failures in 1816–1817 and the early 1820s plunged Russian provinces into famine and deepened rural impoverishment. Exposure to Western European constitutional ideas during the Napoleonic campaigns, contrasted against domestic economic stagnation and autocratic repression, radicalized young aristocratic officers. This tension culminated in the Decembrist Revolt of 1825.
+        see_also:
+          - text: "Decembrist revolt on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Decembrist_revolt"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "The Jiaqing Transition & White Lotus Rebellion"
+        subtitle: "China"
+        location: [32.0, 109.0]
+        media:
+          type: image
+          url: "assets/sample-sunset.jpg"
+          credit: "Sample JPG image"
+          caption: "Sample JPG photo - not related to this event."
+        body: |
+          Entering the 19th century, the Qing Dynasty transitioned from the prosperity of the Qianlong era into systemic decline as the Dalton Minimum brought severe cooling, erratic monsoons, and catastrophic flooding along the Yellow and Yangtze Rivers. Unseasonable frosts and droughts—sharply intensified in Yunnan and northern China following the 1815 Tambora eruption—ruined rice and grain harvests, triggering widespread famine, inflation, and mass internal migration into marginal highlands. Desperate, displaced settlers and impoverished peasants joined the millenarian White Lotus Rebellion (1794–1804) and the Eight Trigrams Uprising (1813), draining the imperial treasury and exposing the decay of Qing banner armies.
+        see_also:
+          - text: "White Lotus Rebellion on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/White_Lotus_Rebellion"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Tenpō Precursors & Agrarian Unrest"
+        subtitle: "Japan"
+        location: [39.7, 140.1]
+        media:
+          type: image
+          url: "https://picsum.photos/seed/tohoku/800/450"
+          credit: "Random sample photo from picsum.photos"
+          caption: "Sample photo - not related to this event."
+        body: |
+          During the Dalton Minimum, Tokugawa Japan endured renewed climatic cooling, cool, rainy summers, and recurrent crop failures that eroded rural stability following the devastating Tenmei famine of the 1780s. Cold snaps and early frosts—particularly in northern Honshu during the 1790s and the post-Tambora years—repeatedly depressed rice yields, driving up urban food prices and triggering frequent peasant uprisings (hyakushō ikki) and urban rice riots (uchikowashi). Constrained by strict sakoku isolation and an inflexible rice-based tax system, the shogunate struggled to manage rural impoverishment and growing foreign naval intrusions along its coasts.
+        see_also:
+          - text: "Great Tenmei famine on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Great_Tenmei_famine"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Late Mughal Collapse & East India Company Expansion"
+        subtitle: "Indian Subcontinent"
+        location: [22.57, 88.36]
+        media:
+          type: youtube
+          url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+          credit: "YouTube"
+          caption: "Sample YouTube video - not related to this event."
+        body: |
+          Across the Indian subcontinent, the Dalton Minimum coincided with severe disruptions to the Indian Ocean monsoon cycle, triggering catastrophic El Niño-linked droughts and famines—most notably the Doji Bara ("Skull Famine") of 1791–1792 and widespread crop failures following the 1815 Tambora eruption. Millions perished across the Deccan, Madras, and northern India as agrarian collapse destroyed rural livelihoods and sparked virulent cholera epidemics—most famously the 1817 Bengal cholera outbreak that spread globally. Exploiting the demographic exhaustion, fiscal bankruptcy, and internecine warfare among the Maratha Confederacy, Mysore, and declining Mughal successor states, the British East India Company achieved territorial hegemony over India by 1818.
+        see_also:
+          - text: "East India Company on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/East_India_Company"
+        references:
+          - "Project research notes (testdata.txt)"
+
+      - title: "Zemene Mesafint & Red Sea Stagnation"
+        subtitle: "Horn of Africa"
+        location: [12.6, 37.47]
+        body: |
+          During the Dalton Minimum, the Horn of Africa endured pronounced aridification and erratic seasonal rainfall, worsening the political fragmentation of Ethiopia's Zemene Mesafint ("Era of the Princes"). Repeated monsoon failures and low Nile discharges triggered severe droughts, locust plagues, and devastating famines across the Ethiopian Highlands in the 1790s and 1810s. Agrarian scarcity and declining Red Sea commerce—further disrupted by regional conflicts and early 19th-century Wahhabi and Egyptian campaigns in Arabia—starved the central Solomonic monarchy in Gondar of revenue, reducing emperors to powerless figureheads dominated by rival regional warlords (ras).
+        see_also:
+          - text: "Zemene Mesafint on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Zemene_Mesafint"
+        references:
+          - "Project research notes (testdata.txt)"

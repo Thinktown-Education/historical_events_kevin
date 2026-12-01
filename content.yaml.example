@@ -1,0 +1,170 @@
+# =====================================================================
+#  WEBSITE CONTENT
+#
+#  This is the only file you need to change to update the website.
+#  See README.md, section "Editing guide", for step-by-step help.
+#
+#  Quick tips:
+#  - Lines that start with # are notes. The website ignores them.
+#  - Spaces at the start of a line matter. Use spaces, never tabs.
+#  - Put text inside "double quotes".
+#  - The content below is SAMPLE content. Replace it with your own.
+# =====================================================================
+
+site:
+  title: "Europe Through Time"
+  subtitle: "Sample content - replace it with your own project"
+
+map:
+  # Where the map starts: [latitude, longitude]
+  center: [48.0, 8.0]
+  # How close the map starts: 1 = whole world, 18 = one street
+  zoom: 4
+
+# Each period is one button on the timeline, in this order.
+periods:
+
+  # -------------------------------------------------------------------
+  - name: "Ice Age"
+    years: "Before 9700 BC"
+    description: "Large parts of Europe were covered by ice. People lived by hunting animals like mammoths, reindeer, and horses. Some of them painted these animals on cave walls."
+    events:
+
+      - title: "Chauvet Cave"
+        subtitle: "Southern France, more than 30,000 years ago"
+        location: [44.3877, 4.4161]
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Replace this with a photo of the cave paintings."
+        body: |
+          Chauvet Cave holds some of the oldest known cave paintings in the world. Artists drew horses, lions, rhinos, and mammoths on the walls.
+
+          A rockfall closed the cave entrance thousands of years ago. This kept the paintings safe until explorers found them in 1994.
+        see_also:
+          - text: "Chauvet Cave on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Chauvet_Cave"
+        references:
+          - "Sample reference: Author, A. (Year). Book Title. Publisher."
+
+      - title: "Lascaux Cave"
+        subtitle: "Southwest France, about 17,000 years ago"
+        location: [45.0539, 1.1679]
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Replace this with a photo of the Hall of the Bulls."
+        body: |
+          Four teenagers found Lascaux Cave in 1940. The walls are covered with hundreds of painted animals.
+
+          The cave was closed to visitors in 1963 to protect the paintings. Today people visit exact copies of the cave instead.
+        see_also:
+          - text: "Lascaux on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Lascaux"
+
+      - title: "Altamira Cave"
+        subtitle: "Northern Spain"
+        location: [43.3772, -4.1188]
+        body: |
+          Altamira is famous for its ceiling of painted bison. When it was found in the 1800s, many experts did not believe that Ice Age people could make such art.
+        see_also:
+          - text: "Cave of Altamira on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+
+  # -------------------------------------------------------------------
+  - name: "Warm Age"
+    years: "9700 - 2000 BC"
+    description: "The ice melted and the climate became warmer. Sea levels rose. People started farming, keeping animals, and living in villages."
+    events:
+
+      - title: "Doggerland"
+        subtitle: "A lost land under the North Sea"
+        location: [54.5, 2.0]
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Replace this with a map of Doggerland."
+        body: |
+          During the Ice Age, Britain was joined to the rest of Europe by land. People and animals lived there.
+
+          As the ice melted, the sea rose and slowly covered this land. By around 6000 BC it was gone.
+        see_also:
+          - text: "Doggerland on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Doggerland"
+
+      - title: "Çatalhöyük"
+        subtitle: "Central Turkey, about 7100 - 5700 BC"
+        location: [37.667, 32.8274]
+        body: |
+          Çatalhöyük was one of the largest early farming towns. Houses were built right next to each other, and people walked across the roofs.
+
+          They entered their homes through holes in the roof.
+        see_also:
+          - text: "Çatalhöyük on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+
+      - title: "Stonehenge"
+        subtitle: "Southern England, about 3000 - 2000 BC"
+        location: [51.1789, -1.8262]
+        # Optional: how close the map zooms in for this event
+        zoom: 9
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Replace this with a photo of Stonehenge."
+        body: |
+          Stonehenge is a ring of huge standing stones. It was built in several stages over about 1,000 years.
+
+          Some of the smaller stones came from Wales, more than 200 km away.
+        see_also:
+          - text: "Stonehenge on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Stonehenge"
+
+  # -------------------------------------------------------------------
+  - name: "Middle Ages"
+    years: "500 - 1500 AD"
+    description: "Kings, churches, and cities grew across Europe. Many famous buildings from this time are still standing today."
+    events:
+
+      - title: "Hagia Sophia"
+        subtitle: "Constantinople (now Istanbul), finished in 537"
+        location: [41.0086, 28.9802]
+        media:
+          type: image
+          url: "assets/placeholder.svg"
+          credit: "Placeholder image"
+          caption: "Replace this with a photo of the great dome."
+        body: |
+          Emperor Justinian built Hagia Sophia as a church. Its huge dome was one of the biggest in the world for centuries.
+        see_also:
+          - text: "Hagia Sophia on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Hagia_Sophia"
+
+      - title: "Notre-Dame de Paris"
+        subtitle: "Paris, France, started in 1163"
+        location: [48.853, 2.3499]
+        # Example: show a video instead of an image.
+        # Remove the # at the start of the 4 "media" lines at the bottom.
+        # For your own video file, put it in the assets folder and use type: video, url: "assets/your-video.mp4".
+        # For YouTube, use type: youtube and paste the YouTube link as the url.
+        # media:
+        #   type: youtube
+        #   url: "https://www.youtube.com/watch?v=VIDEO_ID"
+        #   caption: "A short video about the cathedral."
+        body: |
+          Building Notre-Dame took nearly 200 years. It is one of the best-known Gothic cathedrals.
+
+          A fire badly damaged the roof in 2019. The cathedral reopened in December 2024.
+        see_also:
+          - text: "Notre-Dame de Paris on Wikipedia"
+            url: "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+
+      # The smallest possible event: only "title" and "location" are required.
+      - title: "Magna Carta"
+        subtitle: "Runnymede, England, 1215"
+        location: [51.444, -0.565]
+        body: "King John agreed to the Magna Carta in a meadow by the River Thames. It said that the king also had to follow the law."

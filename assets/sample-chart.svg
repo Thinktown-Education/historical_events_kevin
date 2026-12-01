@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f6f3ee"/>
+  <g stroke="#ddd5c8" stroke-width="1">
+    <line x1="80" y1="80" x2="760" y2="80"/>
+    <line x1="80" y1="170" x2="760" y2="170"/>
+    <line x1="80" y1="260" x2="760" y2="260"/>
+    <line x1="80" y1="350" x2="760" y2="350"/>
+  </g>
+  <line x1="80" y1="60" x2="80" y2="370" stroke="#5f6b76" stroke-width="2"/>
+  <line x1="80" y1="370" x2="760" y2="370" stroke="#5f6b76" stroke-width="2"/>
+  <polyline fill="none" stroke="#b4462b" stroke-width="4" stroke-linejoin="round"
+    points="80,150 160,130 240,140 320,200 400,250 480,230 560,290 640,280 720,240 760,200"/>
+  <text x="420" y="45" font-family="Georgia, serif" font-size="26" fill="#1f2933" text-anchor="middle">Sample chart</text>
+  <text x="420" y="410" font-family="system-ui, sans-serif" font-size="16" fill="#5f6b76" text-anchor="middle">Not real data - replace with your own image</text>
+</svg>
