@@ -24,6 +24,16 @@ map:
   center: [35.0, 60.0]
   # How close the map starts: 1 = whole world, 18 = one street
   zoom: 3
+  # How close the map zooms in when a point is clicked (same scale as above).
+  # An event can set its own "zoom" to override this.
+  click_zoom: 8
+  # Marker colors. Give each type a name and a color in "quotes".
+  # Then add  marker_type: name  to an event. Events without it use the default red.
+  marker_type:
+    prosperity: "#2a9d8f"   # growth and golden ages
+    rise: "#e9c46a"         # new powers rising in hard times
+    crisis: "#e76f51"       # famine, plague, decline
+    conflict: "#6d2e46"     # wars and revolts
 
 # Each period is one button on the timeline, in this order.
 periods:
@@ -67,6 +77,7 @@ periods:
       - title: "High Medieval Ages - Western Europe"
         subtitle: "~1000 - 1300"
         location: [47.0, 2.0]
+        marker_type: prosperity
         media:
           type: image
           url: "https://picsum.photos/seed/western-europe/800/450"
@@ -83,6 +94,7 @@ periods:
       - title: "High Medieval Ages - Southern Europe"
         subtitle: "~1000 - 1300"
         location: [42.8, 12.0]
+        marker_type: prosperity
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -101,6 +113,7 @@ periods:
       - title: "High Medieval Ages - Central Europe"
         subtitle: "~1000 - 1300"
         location: [49.5, 16.0]
+        marker_type: prosperity
         body: |
           The region simillarly overwent substantial population and economic growth and political transformation. The Holy Roman Empire was established and consolidated and had undergone a series of events that gradually transformed it into the decentralised state that people later were more familiar with, and Catholicism and feudalism spread to regions beyond the original Roman borders such as Bohemia, Hungary and Poland where new feudal monarchies were established and consolidated under the guidance of these principles. The German Ostsiedlung expanded their ethnic border Eastwards and populated the undeveloped lands of the eastern North European Plain and the Pannonian Plain. New trade routes deeply connected these areas to the traditional economic centers in the Mediterraenan basin, giving rise to free cities relying on commerce across greater Germania and iconically the establishment of the Hanseatic league.
         see_also:
@@ -112,6 +125,7 @@ periods:
       - title: "High Medieval Ages - Northern Europe"
         subtitle: "~1000 - 1300"
         location: [60.5, 14.0]
+        marker_type: prosperity
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -128,6 +142,7 @@ periods:
       - title: "High Medieval Ages - Eastern Europe"
         subtitle: "~1000 - 1300"
         location: [50.45, 30.52]
+        marker_type: prosperity
         media:
           type: image
           url: "assets/sample-map.png"
@@ -144,6 +159,7 @@ periods:
       - title: "High Medieval Ages - Balkans & Asia Minor"
         subtitle: "~1000 - 1300"
         location: [41.01, 28.98]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/balkans/800/450"
@@ -160,6 +176,7 @@ periods:
       - title: "Song Dynasty"
         subtitle: "China, 960 - 1279"
         location: [34.8, 114.3]
+        marker_type: prosperity
         media:
           type: image
           url: "assets/sample-sunset.jpg"
@@ -176,6 +193,7 @@ periods:
       - title: "Iranian Intermezzo"
         subtitle: "Iranian Plateau, ~821 - 1055"
         location: [39.77, 64.42]
+        marker_type: prosperity
         media:
           type: youtube
           url: "https://youtu.be/jNQXAC9IVRw"
@@ -192,6 +210,7 @@ periods:
       - title: "Islamic Middle Period - Egypt"
         subtitle: "New Heartland of Islamic Civilisation"
         location: [30.04, 31.24]
+        marker_type: prosperity
         body: |
           Following the decline of Baghdad, Egypt emerged as the premier political, economic, and intellectual center of the Islamic world under the Shia Fatimids, Sunni Ayyubids, and early Mamluks. Regular Nile floods during this climatic era sustained abundant agricultural yields, while the redirection of Indian Ocean-Mediterranean spice trade through the Red Sea fueled immense commercial wealth and rapid urbanization in Cairo. This prosperity funded monumental architecture, renowned institutions of learning like Al-Azhar, and major advancements in medicine, optics, and astronomy by scholars such as Ibn al-Haytham and Maimonides. However, the region remained acutely sensitive to hydrological shifts; periodic low-Nile anomalies—most notably the catastrophic Mustansirite Hardship in the 1060s—triggered severe famines and plagues, while the eventual onset of cooler, more erratic climatic patterns in the 14th century began straining Mamluk agrarian revenues.
         see_also:
@@ -203,6 +222,7 @@ periods:
       - title: "Islamic Middle Period - Maghreb"
         subtitle: "Almoravid & Almohad empires"
         location: [31.63, -8.0]
+        marker_type: prosperity
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -219,6 +239,7 @@ periods:
       - title: "Late Classical & Mid-early Feudal Japan"
         subtitle: "Japan"
         location: [35.01, 135.77]
+        marker_type: prosperity
         media:
           type: image
           url: "https://picsum.photos/seed/japan-heian/800/450"
@@ -235,6 +256,7 @@ periods:
       - title: "Pax Mongolica"
         subtitle: "Western Steppes"
         location: [48.5, 52.0]
+        marker_type: rise
         media:
           type: image
           url: "assets/sample-portrait.jpg"
@@ -255,6 +277,7 @@ periods:
       - title: "From \"Barbarians\" to \"Northern Dynasty (of China)\""
         subtitle: "Eastern Steppes"
         location: [43.95, 119.38]
+        marker_type: rise
         body: |
           The Eastern Steppes and Manchuria witnessed the transformation of semi-nomadic and forest-steppe peoples—the Khitan Liao, Tangut Western Xia, and Jurchen Jin—into sophisticated, Sinicized conquest dynasties governing northern China. Warmer temperatures and increased precipitation on the Mongolian plateau during the Medieval Warm Period expanded grazing capacities and enabled localized agriculture, fueling demographic growth and state formation. Adopting Chinese bureaucratic institutions while preserving native martial traditions, these regimes presided over thriving economies, print culture, Buddhist scholarship, and distinctive architecture, acting as vital commercial bridges along the Silk Road. In the early 13th century, peak climatic warmth and abundant rainfall in Mongolia supercharged pastoral productivity, enabling Genghis Khan to unify the steppe tribes and launch the Mongol Empire, which subsequently conquered the Jin, Xia, and Song to establish the Yuan Dynasty.
         see_also:
@@ -266,6 +289,7 @@ periods:
       - title: "Khmer Empire"
         subtitle: "Southeast Asia"
         location: [13.41, 103.87]
+        marker_type: prosperity
         media:
           type: image
           url: "assets/sample-city.jpg"
@@ -282,6 +306,7 @@ periods:
       - title: "Zenith of Chola & Introduction of Islamism"
         subtitle: "India"
         location: [10.78, 79.13]
+        marker_type: prosperity
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -298,6 +323,7 @@ periods:
       - title: "Zagwe & Early Solomonic Revival"
         subtitle: "Horn of Africa"
         location: [12.03, 39.04]
+        marker_type: prosperity
         media:
           type: image
           url: "https://picsum.photos/seed/lalibela/800/450"
@@ -320,6 +346,7 @@ periods:
       - title: "Hundred Years War"
         subtitle: "Western Europe"
         location: [48.8, 1.5]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/hundred-years/800/450"
@@ -337,6 +364,7 @@ periods:
 
       - title: "Crisis of the Late Medieval Ages - Middle Europe"
         location: [50.08, 14.42]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-diagram.png"
@@ -353,6 +381,7 @@ periods:
       # Author note: 抱团取暖，可以在此处增加complexity分析 (Kalmar Union)
       - title: "Crisis of the Late Medieval Ages - Northern Europe"
         location: [56.66, 16.36]
+        marker_type: crisis
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -369,6 +398,7 @@ periods:
       # Author note: 可以在此处增加complexity分析 (double-entry bookkeeping)
       - title: "Crisis of the Late Medieval Ages - Southern Europe"
         location: [43.77, 11.25]
+        marker_type: crisis
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -386,6 +416,7 @@ periods:
       - title: "Rise of Lithuania"
         subtitle: "Eastern Europe"
         location: [54.69, 25.28]
+        marker_type: rise
         body: |
           While much of Eastern Europe remained subjugated under the Mongol Golden Horde, the Grand Duchy of Lithuania exploited the regional power vacuum to expand rapidly from the Baltic to the Black Sea. Although cooler temperatures and intermittent famines strained northern agriculture, Lithuania's vast forested terrain and lower urban density initially buffered it from the worst demographic shocks of the Black Death compared to Western Europe. Under Grand Dukes Gediminas, Algirdas, and Vytautas, the pagan state absorbed weakened Rus’ principalities, halting Teutonic expansion and emerging as Europe's largest territorial polity before converting to Catholicism through the 1386 Union of Krewo with Poland. Culturally, Lithuania developed a unique multi-ethnic synthesis where Ruthenian served as the administrative chancery language, fostering Orthodox and Catholic manuscript traditions, fortified brick architecture, and resilient frontier governance.
         see_also:
@@ -398,6 +429,7 @@ periods:
       - title: "Rise of the Ottoman Empire"
         subtitle: "Balkans & Asia Minor"
         location: [40.18, 29.06]
+        marker_type: rise
         media:
           type: image
           url: "assets/sample-sunset.jpg"
@@ -415,6 +447,7 @@ periods:
       - title: "Scourge from Central Asia"
         subtitle: "Timurid Empire - Iranian Plateau, Central Asia & Fertile Crescent"
         location: [39.65, 66.96]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/samarkand/800/450"
@@ -431,6 +464,7 @@ periods:
       - title: "Decline of the Mamluks"
         subtitle: "Egypt"
         location: [30.04, 31.24]
+        marker_type: crisis
         body: |
           Entering the 14th century, the Mamluk Sultanate transitioned from its golden age into a prolonged era of demographic contraction, economic stagnation, and political instability. Erratic climatic patterns associated with the early Little Ice Age disrupted East African monsoon rainfall, causing frequent low-Nile droughts alternating with destructive floods that devastated Egyptian grain yields. When the Black Death struck Cairo in 1347–1349, it killed roughly a third to forty percent of the population, triggering an acute agrarian labor shortage, the collapse of vital irrigation maintenance, and repeated plague recurrences every decade. Diminishing agricultural tax revenues fractured Mamluk military cohesion and spurred currency debasement, while state monopolies crippled local artisanal industries.
         see_also:
@@ -442,6 +476,7 @@ periods:
       - title: "Solidification of Disunification"
         subtitle: "Maghreb"
         location: [34.03, -5.0]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-small.png"
@@ -458,6 +493,7 @@ periods:
       - title: "Red Turban Revolts and The Collapse of Yuan"
         subtitle: "China & Eastern Steppes"
         location: [34.0, 116.0]
+        marker_type: conflict
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -474,6 +510,7 @@ periods:
       - title: "Collapse of the Golden Horde"
         subtitle: "Western Steppes"
         location: [47.15, 47.45]
+        marker_type: crisis
         media:
           type: image
           url: "https://picsum.photos/seed/golden-horde/800/450"
@@ -490,6 +527,7 @@ periods:
       - title: "Decline of Khmer"
         subtitle: "Southeast Asia"
         location: [13.41, 103.87]
+        marker_type: crisis
         media:
           type: youtube
           url: "https://youtu.be/jNQXAC9IVRw"
@@ -506,6 +544,7 @@ periods:
       - title: "Fragmentation of the Delhi Sultanate"
         subtitle: "India"
         location: [28.61, 77.21]
+        marker_type: crisis
         body: |
           Entering the 14th century, the Indian subcontinent shifted from rapid imperial expansion under the early Tughlaq dynasty into severe demographic, ecological, and political fragmentation. The onset of the early Little Ice Age disrupted Indian Ocean monsoon patterns, triggering prolonged, devastating famines across northern India—most notably the catastrophic Doab famine of the 1330s—which crippled agrarian tax revenues and sparked widespread peasant rebellions. Simultaneously, the Black Death struck the sultanate's armies and urban centers in the mid-1340s, depleting military manpower and accelerating the secession of provincial governors into independent regional powers, including the Bahmani Sultanate and the Vijayanagara Empire in the Deccan. This terminal decline culminated in Timur's brutal invasion and sack of Delhi in 1398, which shattered central authority.
         see_also:
@@ -517,6 +556,7 @@ periods:
       - title: "Rift Valley Wars & Plagues"
         subtitle: "Horn of Africa"
         location: [10.0, 40.0]
+        marker_type: conflict
         media:
           type: image
           url: "assets/sample-map.png"
@@ -539,6 +579,7 @@ periods:
       - title: "Celali Revolts"
         subtitle: "Asia Minor & Fertile Crescent"
         location: [39.0, 35.0]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/anatolia/800/450"
@@ -555,6 +596,7 @@ periods:
       - title: "De-urbanisation of Spain"
         subtitle: "Southern Europe"
         location: [41.65, -4.72]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-city.jpg"
@@ -571,6 +613,7 @@ periods:
       - title: "Subjugation & Decline of Italy"
         subtitle: "Southern Europe"
         location: [45.46, 9.19]
+        marker_type: crisis
         body: |
           Following the Italian Wars, most of the peninsula fell under direct or indirect Spanish Habsburg hegemony, initiating a period of political subjugation and relative economic stagnation. The sharper cooling of the late 16th century brought harsh winters, Alpine glacial advances, and recurrent harvest failures—most notably the severe Mediterranean famine of the 1590s—which forced northern Italian cities to rely on imported northern European grain. Competing against rising Atlantic maritime powers and burdened by rigid guild structures, Italian textile manufacturing and Mediterranean trade steadily contracted, a decline exacerbated by the devastating plague outbreaks of 1575–1577 and 1629–1631.
         see_also:
@@ -582,6 +625,7 @@ periods:
       - title: "French Religious Wars"
         subtitle: "Western Europe"
         location: [48.86, 2.35]
+        marker_type: conflict
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -599,6 +643,7 @@ periods:
       - title: "English Age of Absolutism"
         subtitle: "Western Europe"
         location: [51.51, -0.13]
+        marker_type: rise
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -615,6 +660,7 @@ periods:
       - title: "Eighty Years Wars"
         subtitle: "Western Europe"
         location: [52.16, 4.49]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/low-countries/800/450"
@@ -631,6 +677,7 @@ periods:
       - title: "Religious Reformation & Wars"
         subtitle: "Central Europe"
         location: [50.1, 10.5]
+        marker_type: conflict
         media:
           type: image
           url: "assets/sample-diagram.png"
@@ -650,6 +697,7 @@ periods:
       - title: "Rise of Sweden"
         subtitle: "Northern Europe"
         location: [59.33, 18.07]
+        marker_type: rise
         body: |
           Situated at the northern edge of European agriculture, Scandinavia suffered intensely from the cooling of the Grindelwald Fluctuation, which shortened growing seasons, froze Baltic ports, and triggered severe famines across Sweden and Finland in the 1590s and early 1600s. Facing acute domestic resource scarcity and a shrinking agrarian tax base, the Vasa monarchy aggressively pursued external expansion to secure control over lucrative Baltic trade tolls and fertile coastal provinces. Through radical administrative centralization, iron and copper mining mobilization, and innovative military reforms under Gustavus Adolphus, Sweden transformed from a peripheral kingdom into a dominant European great power. Projecting force into Livonia, Prussia, and the Thirty Years' War in Germany, Sweden financed its empire through war contributions and Baltic customs, while establishing universities and fostering early Nordic cartography and natural science.
         see_also:
@@ -661,6 +709,7 @@ periods:
       - title: "The Deluge"
         subtitle: "Central & Eastern Europe"
         location: [52.23, 21.01]
+        marker_type: conflict
         media:
           type: image
           url: "assets/sample-sunset.jpg"
@@ -677,6 +726,7 @@ periods:
       - title: "De-Magyarisation of Pannonia"
         subtitle: "Central Europe"
         location: [47.5, 19.04]
+        marker_type: crisis
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -693,6 +743,7 @@ periods:
       - title: "Time of Troubles"
         subtitle: "Eastern Europe"
         location: [55.75, 37.62]
+        marker_type: crisis
         media:
           type: image
           url: "https://picsum.photos/seed/moscow/800/450"
@@ -709,6 +760,7 @@ periods:
       - title: "Fall of Ming"
         subtitle: "China"
         location: [39.9, 116.4]
+        marker_type: conflict
         media:
           type: youtube
           url: "https://youtu.be/jNQXAC9IVRw"
@@ -725,6 +777,7 @@ periods:
       - title: "Manchurian Conquest of Mongolia"
         subtitle: "Eastern Steppes"
         location: [44.0, 114.0]
+        marker_type: rise
         body: |
           Across the Mongolian plateau, the sharp cooling and aridification of the Little Ice Age severely degraded steppe pasturelands, triggering frequent zud (catastrophic winter freezes) that decimated livestock herds. Facing acute pastoral scarcity and internal political fragmentation among rival Chinggisid khans, Mongol tribes increasingly raided northern Ming borderlands or competed fiercely over diminishing grazing territories. Capitalizing on Mongol disunity and ecological vulnerability, Nurhaci and Hong Taiji unified the Jurchen tribes in the forested river valleys of Manchuria—where mixed agriculture and hunting buffered against pure steppe volatility—and formed the Manchu state. Through strategic marital alliances, Tibetan Buddhist patronage, and decisive military campaigns, the Manchus gradually subjugated the majority of the Mongolian tribes in the following decades.
         see_also:
@@ -736,6 +789,7 @@ periods:
       - title: "Fall of Tatar Khanates"
         subtitle: "Western Steppes"
         location: [55.8, 49.1]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-portrait.jpg"
@@ -754,6 +808,7 @@ periods:
       - title: "Crisis of Ethiopia"
         subtitle: "Horn of Africa"
         location: [12.6, 37.47]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/gondar/800/450"
@@ -770,6 +825,7 @@ periods:
       - title: "Collapse of the Saadi Sultanate"
         subtitle: "North Africa"
         location: [31.63, -8.0]
+        marker_type: crisis
         body: |
           After reaching its zenith by conquering the Songhai Empire across the Sahara in 1591, Morocco's Saadi Sultanate plunged into prolonged anarchy following the death of Ahmad al-Mansur in 1603. The late 16th and early 17th centuries brought severe climatic volatility to North Africa, marked by recurrent multi-year droughts, locust swarms, and devastating plague outbreaks (notably in 1597–1608) that decimated rural populations and crippled irrigated sugar cane agriculture. As trans-Saharan gold revenues dwindled and famine sparked tribal uprisings, the sultanate fractured into rival warring factions in Marrakech and Fez, autonomous Sufi zawiya principalities, and independent maritime corsair republics like Salé, leaving coastal enclaves vulnerable to European encroachment until the rise of the Alaouite dynasty.
         see_also:
@@ -781,6 +837,7 @@ periods:
       - title: "Late Sengoku Crisis & Imjin War"
         subtitle: "Japan"
         location: [34.69, 135.5]
+        marker_type: conflict
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -798,6 +855,7 @@ periods:
       - title: "Crisis of the Toungoo Empire"
         subtitle: "Southeast Asia"
         location: [17.33, 96.48]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-map.png"
@@ -820,6 +878,7 @@ periods:
       - title: "The Fronde & Absolutist Consolidation"
         subtitle: "Western Europe"
         location: [48.86, 2.35]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/fronde/800/450"
@@ -838,6 +897,7 @@ periods:
       - title: "The Great Northern War & Collapse of the Swedish Empire"
         subtitle: "Northern Europe"
         location: [59.33, 18.07]
+        marker_type: conflict
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -854,6 +914,7 @@ periods:
       - title: "War of the Holy League & Ottoman Retreat"
         subtitle: "Central Europe & Balkans"
         location: [48.21, 16.37]
+        marker_type: conflict
         body: |
           Across Central Europe and the Balkans, the Maunder Minimum brought brutal winters, frozen rivers, and erratic summer droughts that severely strained military logistics and rural populations. During the Great Turkish War (1683–1699), extreme winter freezes and recurrent harvest failures devastated Danubian agriculture, triggering widespread peasant flight, banditry, and acute supply crises for both Habsburg and Ottoman armies. Following the failed Ottoman siege of Vienna in 1683, fiscal exhaustion, grain shortages, and janissary mutinies—culminating in the deposition of Sultan Mehmed IV—crippled Ottoman defensive capabilities, enabling the Habsburg-led Holy League to conquer Hungary and Transylvania under the Treaty of Karlowitz (1699). Amidst the protracted frontier devastation, Baroque reconstruction revitalized Central European cities, while early empirical meteorology and military engineering advanced rapidly.
         see_also:
@@ -865,6 +926,7 @@ periods:
       - title: "Petrine Reforms & Great Famine"
         subtitle: "Eastern Europe"
         location: [59.94, 30.31]
+        marker_type: rise
         media:
           type: image
           url: "assets/sample-diagram.png"
@@ -881,6 +943,7 @@ periods:
       - title: "The Kangxi Depression & Qing Consolidation"
         subtitle: "China & Eastern Steppes"
         location: [39.9, 116.4]
+        marker_type: crisis
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -897,6 +960,7 @@ periods:
       - title: "Genroku Famines"
         subtitle: "Japan"
         location: [35.68, 139.69]
+        marker_type: crisis
         media:
           type: image
           url: "https://picsum.photos/seed/edo/800/450"
@@ -913,6 +977,7 @@ periods:
       - title: "Deccan Wars & Mughal Overextension"
         subtitle: "Indian Subcontinent"
         location: [19.88, 75.34]
+        marker_type: conflict
         media:
           type: image
           url: "assets/sample-city.jpg"
@@ -929,6 +994,7 @@ periods:
       - title: "The Zambezi & Nile Droughts"
         subtitle: "Horn of Africa - Gondarine Isolation & Oromo Expansion"
         location: [12.6, 37.47]
+        marker_type: crisis
         body: |
           Across the Horn of Africa, the Maunder Minimum corresponded with pronounced aridification and erratic seasonal rainfall as the Intertropical Convergence Zone shifted southward. Chronic droughts and drastically reduced Blue Nile discharges—recorded in both Ethiopian chronicles and Egyptian nilometers—triggered severe famines, livestock epidemics, and locust plagues across the Ethiopian Highlands in the late 17th century. Diminishing agrarian surpluses weakened central imperial authority in the newly established capital of Gondar, accelerating the autonomy of regional warlords and facilitating further pastoralist Oromo integration and settlement across central Ethiopia. Simultaneously, Red Sea trade contracted amid regional instability, turning the Solomonic monarchy increasingly inward.
         see_also:
@@ -946,6 +1012,7 @@ periods:
       - title: "French Revolution & Napoleonic Wars"
         subtitle: "Western Europe"
         location: [48.86, 2.35]
+        marker_type: conflict
         media:
           type: youtube
           url: "https://youtu.be/jNQXAC9IVRw"
@@ -964,6 +1031,7 @@ periods:
       - title: "The Revolutions of 1820–1821 & Greek Independence"
         subtitle: "Southern Europe & Balkans"
         location: [37.5, 22.4]
+        marker_type: conflict
         media:
           type: image
           url: "https://picsum.photos/seed/peloponnese/800/450"
@@ -980,6 +1048,7 @@ periods:
       - title: "Germanic Economic Crisis & Romantic Nationalism"
         subtitle: "Central Europe"
         location: [50.93, 11.59]
+        marker_type: crisis
         media:
           type: image
           url: "assets/sample-chart.svg"
@@ -996,6 +1065,7 @@ periods:
       - title: "Loss of Finland & Economic Contraction"
         subtitle: "Northern Europe"
         location: [60.17, 24.94]
+        marker_type: crisis
         body: |
           Situated at the northern margin of European cultivation, Scandinavia endured severe climatic cooling during the Dalton Minimum, marked by bitter winters, late spring frosts, and frequent harvest failures in the 1790s, 1800s, and 1816–1817. Agrarian scarcity, combined with British naval blockades during the Napoleonic Wars, crippled maritime commerce and triggered widespread malnutrition and epidemic disease across Sweden, Norway, and Denmark. This acute resource strain weakened Sweden's ability to defend its eastern territories during the Finnish War of 1808–1809, resulting in the loss of Finland to the Russian Empire.
         see_also:
@@ -1007,6 +1077,7 @@ periods:
       - title: "Napoleonic Invasion & Decembrist Revolt"
         subtitle: "Eastern Europe"
         location: [59.94, 30.31]
+        marker_type: conflict
         media:
           type: video
           url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -1023,6 +1094,7 @@ periods:
       - title: "The Jiaqing Transition & White Lotus Rebellion"
         subtitle: "China"
         location: [32.0, 109.0]
+        marker_type: conflict
         media:
           type: image
           url: "assets/sample-sunset.jpg"
@@ -1039,6 +1111,7 @@ periods:
       - title: "Tenpō Precursors & Agrarian Unrest"
         subtitle: "Japan"
         location: [39.7, 140.1]
+        marker_type: crisis
         media:
           type: image
           url: "https://picsum.photos/seed/tohoku/800/450"
@@ -1055,6 +1128,7 @@ periods:
       - title: "Late Mughal Collapse & East India Company Expansion"
         subtitle: "Indian Subcontinent"
         location: [22.57, 88.36]
+        marker_type: crisis
         media:
           type: youtube
           url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
@@ -1071,6 +1145,7 @@ periods:
       - title: "Zemene Mesafint & Red Sea Stagnation"
         subtitle: "Horn of Africa"
         location: [12.6, 37.47]
+        marker_type: crisis
         body: |
           During the Dalton Minimum, the Horn of Africa endured pronounced aridification and erratic seasonal rainfall, worsening the political fragmentation of Ethiopia's Zemene Mesafint ("Era of the Princes"). Repeated monsoon failures and low Nile discharges triggered severe droughts, locust plagues, and devastating famines across the Ethiopian Highlands in the 1790s and 1810s. Agrarian scarcity and declining Red Sea commerce—further disrupted by regional conflicts and early 19th-century Wahhabi and Egyptian campaigns in Arabia—starved the central Solomonic monarchy in Gondar of revenue, reducing emperors to powerless figureheads dominated by rival regional warlords (ras).
         see_also:

@@ -62,7 +62,7 @@ function normalizeConfig(data, problems) {
   }
   const usedIds = new Set();
   data.periods.forEach((period, i) => {
-    config.periods.push(normalizePeriod(period, i, usedIds, problems));
+    config.periods.push(normalizePeriod(period, i, usedIds, config.map.markerTypes, problems));
   });
   return config;
 }
@@ -73,9 +73,12 @@ function normalizeMap(map, problems) {
     zoom: 2,
     tiles: DEFAULT_TILES,
     attribution: DEFAULT_ATTRIBUTION,
+    clickZoom: null,
+    markerTypes: new Map(),
   };
   if (map.center != null) result.center = latLng(map.center, 'map: "center"', problems) || result.center;
   if (map.zoom != null) result.zoom = zoomLevel(map.zoom, 'map: "zoom"', problems) ?? result.zoom;
+  if (map.click_zoom != null) result.clickZoom = zoomLevel(map.click_zoom, 'map: "click_zoom"', problems);
   if (map.tiles != null) {
     const tiles = text(map.tiles);
     if (/^https?:\/\//i.test(tiles)) {
@@ -87,10 +90,41 @@ function normalizeMap(map, problems) {
   }
   // Leaflet shows attribution as HTML. Removing < and > blocks tags but keeps entities like &copy;.
   if (map.attribution != null) result.attribution = text(map.attribution).replace(/[<>]/g, '');
+  if (map.marker_type != null) result.markerTypes = normalizeMarkerTypes(map.marker_type, problems);
   return result;
 }
 
-function normalizePeriod(period, index, usedIds, problems) {
+function normalizeMarkerTypes(value, problems) {
+  const types = new Map();
+  if (!isObject(value)) {
+    problems.push('map: "marker_type" must be a list of names and colors, like  history: "#0000ff"');
+    return types;
+  }
+  for (const [rawName, rawColor] of Object.entries(value)) {
+    const name = rawName.trim();
+    // Unquoted #0000ff is read as a YAML comment, so the value arrives empty.
+    if (rawColor == null) {
+      problems.push(`map: marker_type "${name}" has no color. Put the color in quotes, like "#0000ff".`);
+      continue;
+    }
+    let color = text(rawColor);
+    if (!color.startsWith('#')) color = `#${color}`;
+    if (!/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(color)) {
+      problems.push(`map: marker_type "${name}" color must look like "#0000ff".`);
+      continue;
+    }
+    types.set(name, { color, textColor: readableTextColor(color) });
+  }
+  return types;
+}
+
+function readableTextColor(hex) {
+  const full = hex.length === 4 ? [...hex.slice(1)].map((c) => c + c).join('') : hex.slice(1);
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16));
+  return (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#1f2933' : '#ffffff';
+}
+
+function normalizePeriod(period, index, usedIds, markerTypes, problems) {
   const fallback = `Period ${index + 1}`;
   if (!isObject(period)) {
     problems.push(`${fallback} is not in the expected format.`);
@@ -120,11 +154,11 @@ function normalizePeriod(period, index, usedIds, problems) {
     problems.push(`${label}: "events" must be a list. Start each event with "- title:".`);
     return result;
   }
-  result.events = period.events.map((event, j) => normalizeEvent(event, j, label, problems));
+  result.events = period.events.map((event, j) => normalizeEvent(event, j, label, markerTypes, problems));
   return result;
 }
 
-function normalizeEvent(event, index, periodLabel, problems) {
+function normalizeEvent(event, index, periodLabel, markerTypes, problems) {
   const fallback = `${periodLabel}, event ${index + 1}`;
   if (!isObject(event)) {
     problems.push(`${fallback} is not in the expected format.`);
@@ -139,10 +173,21 @@ function normalizeEvent(event, index, periodLabel, problems) {
   if (event.location == null) problems.push(`${label} is missing "location".`);
   else location = latLng(event.location, `${label}: "location"`, problems);
 
+  let marker = null;
+  const markerType = text(event.marker_type);
+  if (markerType) {
+    marker = markerTypes.get(markerType) ?? null;
+    if (!marker) {
+      const known = [...markerTypes.keys()].join(', ') || '(none defined)';
+      problems.push(`${label}: marker_type "${markerType}" is not listed under map: marker_type. Known types: ${known}.`);
+    }
+  }
+
   return {
     title,
     subtitle: text(event.subtitle),
     location,
+    marker,
     zoom: event.zoom == null ? null : zoomLevel(event.zoom, `${label}: "zoom"`, problems),
     media: event.media == null ? null : normalizeMedia(event.media, label, problems),
     body: paragraphs(event.body),

@@ -1,4 +1,4 @@
-import { el, setChildren } from './dom.js';
+import { el, setChildren, applyMarkerColors } from './dom.js';
 
 export function createPanel(container, { onOverview, onEvent }) {
   function showPeriod(period) {
@@ -14,18 +14,20 @@ export function createPanel(container, { onOverview, onEvent }) {
             el(
               'ol',
               { className: 'event-list' },
-              events.map((event, i) =>
-                el(
+              events.map((event, i) => {
+                const number = el('span', { className: 'event-number', text: String(i + 1) });
+                applyMarkerColors(number, event.marker);
+                return el(
                   'li',
                   {},
                   el(
                     'button',
                     { type: 'button', className: 'event-link', onClick: () => onEvent(i) },
-                    el('span', { className: 'event-number', text: String(i + 1) }),
+                    number,
                     el('span', { text: event.title }),
                   ),
-                ),
-              ),
+                );
+              }),
             ),
           ]
         : el('p', { className: 'panel-empty', text: 'No events for this period yet.' }),

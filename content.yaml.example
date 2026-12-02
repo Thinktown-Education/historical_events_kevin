@@ -20,6 +20,14 @@ map:
   center: [48.0, 8.0]
   # How close the map starts: 1 = whole world, 18 = one street
   zoom: 4
+  # Optional: how close the map zooms in when a point is clicked.
+  # Leave it out to only move the map, not zoom in.
+  click_zoom: 6
+  # Optional: marker colors. Put colors in "quotes".
+  # Add  marker_type: name  to an event to use one.
+  marker_type:
+    art: "#2a9d8f"
+    landmark: "#e9c46a"
 
 # Each period is one button on the timeline, in this order.
 periods:
@@ -33,6 +41,7 @@ periods:
       - title: "Chauvet Cave"
         subtitle: "Southern France, more than 30,000 years ago"
         location: [44.3877, 4.4161]
+        marker_type: art
         media:
           type: image
           url: "assets/placeholder.svg"
@@ -51,6 +60,7 @@ periods:
       - title: "Lascaux Cave"
         subtitle: "Southwest France, about 17,000 years ago"
         location: [45.0539, 1.1679]
+        marker_type: art
         media:
           type: image
           url: "assets/placeholder.svg"
@@ -109,6 +119,7 @@ periods:
       - title: "Stonehenge"
         subtitle: "Southern England, about 3000 - 2000 BC"
         location: [51.1789, -1.8262]
+        marker_type: landmark
         # Optional: how close the map zooms in for this event
         zoom: 9
         media:

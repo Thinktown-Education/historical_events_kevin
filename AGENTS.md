@@ -88,7 +88,10 @@ Still placeholders in `content.yaml`:
 ## Code Notes
 
 - `config.js` turns raw YAML into a clean object. Other modules trust that object and do not re-check it.
-- Event extras beyond the plan: optional `zoom` per event; `media.type` is guessed from the URL if left out; images have optional `media.fit` (`contain` default, or `cover`).
+- Event extras beyond the plan: optional `zoom` per event; optional `map.click_zoom` (zoom on marker click; order is event `zoom` > `click_zoom` > fallback that keeps the current zoom or fits the period, never zooming out); `media.type` is guessed from the URL if left out; images have optional `media.fit` (`contain` default, or `cover`); optional `map.marker_type` (name -> `#rrggbb`) with per-event `marker_type` to color markers and side-list numbers.
+- Marker colors are applied as CSS variables `--marker-color` / `--marker-text` via `applyMarkerColors()` in `dom.js`. Text color is picked automatically for contrast.
+- A bottom-left Leaflet control (`.map-legend`, `addLegend()` in `map.js`) lists all `map.marker_type` entries. It is hidden when no types are defined.
+- In YAML, an unquoted `#color` is a comment, so the value is empty. `config.js` reports this with a "put the color in quotes" message.
 - Images always render in a fixed 16:9 `.image-frame`, wrapped in a link that opens the full-size file in a new tab. `contain` never enlarges small images.
 - `el()` children: arrays are flattened, and `null`, `false`, `''` are skipped. Use `setChildren()` instead of `replaceChildren()` when passing arrays.
 - Do not put a CSS `transform` on `.event-marker`. Leaflet uses `transform` to position markers. Style the inner `span` instead.

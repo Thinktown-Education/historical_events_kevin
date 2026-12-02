@@ -108,7 +108,8 @@ Copy this block and paste it under `events:` of a period. Keep the `-` lined up 
 | `body` | No | Main text |
 | `see_also` | No | List of external links |
 | `references` | No | List of sources |
-| `zoom` | No | How close the map zooms in for this event (1 to 18) |
+| `zoom` | No | How close the map zooms in for this event (1 to 18). Overrides `click_zoom`. |
+| `marker_type` | No | Color group of the point, from `map: marker_type` (see "Marker colors") |
 
 If you leave out a field that is not required, that part is simply hidden.
 
@@ -177,9 +178,43 @@ Only use images and videos you have the right to use, and write the source in `c
 map:
   center: [48.0, 8.0]   # Where the map starts
   zoom: 4               # 1 = whole world, 18 = one street
+  click_zoom: 6         # How close the map zooms in when a point is clicked
 ```
 
+- `click_zoom` is optional. If you leave it out, clicking a point only moves the map to it.
+- An event's own `zoom` wins over `click_zoom`, so you can zoom closer on one special place.
+- Zoom guide: 2 = most of the world, 4 = a continent, 6 = a large country, 8 = a region, 10 = a city.
+
 A period can also have its own `center` and `zoom`. If it does not, the map zooms to fit all of its events.
+
+### Marker colors
+
+You can give points different colors, for example one color for wars and another for golden ages.
+
+1. List the types and their colors under `map:`. Pick any names you like.
+
+   ```yaml
+   map:
+     marker_type:
+       prosperity: "#2a9d8f"
+       conflict: "#6d2e46"
+   ```
+
+2. Add `marker_type` to an event, using one of those names:
+
+   ```yaml
+         - title: "The Fronde & Absolutist Consolidation"
+           subtitle: "Western Europe"
+           location: [48.86, 2.35]
+           marker_type: conflict
+   ```
+
+- The color shows on the map point and on the number in the side list.
+- A legend in the bottom-left corner of the map lists every type and its color, in the same order as in `content.yaml`. The legend shows the names exactly as you write them. For names with spaces, use quotes: `"Golden age": "#2a9d8f"`.
+- **Always put colors in quotes.** Without quotes, `#2a9d8f` is read as a note (comment) and the color is lost.
+- Colors use the `#rrggbb` format. Find colors with any "color picker" web search.
+- Events without `marker_type` use the default red.
+- The number on the point turns dark on light colors so it stays readable.
 
 ### Common mistakes
 
@@ -188,6 +223,7 @@ A period can also have its own `center` and `zoom`. If it does not, the map zoom
 | Used Tab to indent | Use spaces only |
 | Lines not lined up | Items at the same level must start at the same column |
 | Text has `:` or `#` in it | Put the text in `"double quotes"` |
+| Marker color is missing | Put the color in quotes: `"#0000ff"`, not `#0000ff` |
 | Text has `"` in it | Use `'single quotes'` around the text, or use `body: \|` with the text on the next lines |
 | Forgot the `-` before a new period or event | Each period and each event starts with `- ` |
 

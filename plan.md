@@ -79,6 +79,9 @@ site:
 map:
   center: [41.88, -87.63]   # [latitude, longitude]
   zoom: 5
+  click_zoom: 6             # Optional. Zoom level when a marker is clicked.
+  marker_type:              # Optional. Marker color groups; events pick one with marker_type.
+    war: "#6d2e46"
   # Optional. Leave as-is to use OpenStreetMap.
   tiles: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
   attribution: "&copy; OpenStreetMap contributors"

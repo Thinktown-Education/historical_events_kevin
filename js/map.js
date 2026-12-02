@@ -1,5 +1,5 @@
 /* global L */
-import { el } from './dom.js';
+import { el, applyMarkerColors } from './dom.js';
 
 const FIT_PADDING = L.point(40, 40);
 const FIT_MAX_ZOOM = 8;
@@ -7,6 +7,7 @@ const FIT_MAX_ZOOM = 8;
 export function createMap(element, mapConfig, onMarkerClick) {
   const map = L.map(element, { center: mapConfig.center, zoom: mapConfig.zoom });
   L.tileLayer(mapConfig.tiles, { attribution: mapConfig.attribution, maxZoom: 19 }).addTo(map);
+  if (mapConfig.markerTypes.size > 0) addLegend(map, mapConfig.markerTypes);
 
   const layer = L.layerGroup().addTo(map);
   let markers = [];
@@ -30,6 +31,7 @@ export function createMap(element, mapConfig, onMarkerClick) {
       marker.on('click', () => onMarkerClick(i));
       marker.addTo(layer);
       marker.getElement().setAttribute('aria-label', event.title);
+      applyMarkerColors(marker.getElement(), event.marker);
       return marker;
     });
 
@@ -50,8 +52,24 @@ export function createMap(element, mapConfig, onMarkerClick) {
     activeMarker = markers[i];
     activeMarker.getElement().classList.add('active');
     activeMarker.setZIndexOffset(1000);
-    map.flyTo(event.location, event.zoom ?? Math.max(map.getZoom(), periodZoom));
+    map.flyTo(event.location, event.zoom ?? mapConfig.clickZoom ?? Math.max(map.getZoom(), periodZoom));
   }
 
   return { showPeriod, selectEvent };
+}
+
+function addLegend(map, markerTypes) {
+  const legend = L.control({ position: 'bottomleft' });
+  legend.onAdd = () => {
+    const items = [...markerTypes].map(([name, marker]) => {
+      const swatch = el('span', { className: 'legend-swatch', 'aria-hidden': 'true' });
+      applyMarkerColors(swatch, marker);
+      return el('li', {}, swatch, el('span', { text: name }));
+    });
+    const box = el('div', { className: 'map-legend', 'aria-label': 'Marker colors' }, el('ul', {}, items));
+    L.DomEvent.disableClickPropagation(box);
+    L.DomEvent.disableScrollPropagation(box);
+    return box;
+  };
+  legend.addTo(map);
 }

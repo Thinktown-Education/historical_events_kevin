@@ -18,3 +18,10 @@ export function setChildren(node, ...children) {
     ...children.flat(Infinity).filter((child) => child != null && child !== false && child !== ''),
   );
 }
+
+// marker comes from map.marker_type in content.yaml; null keeps the default color.
+export function applyMarkerColors(node, marker) {
+  if (!marker) return;
+  node.style.setProperty('--marker-color', marker.color);
+  node.style.setProperty('--marker-text', marker.textColor);
+}
