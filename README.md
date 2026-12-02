@@ -110,6 +110,7 @@ Copy this block and paste it under `events:` of a period. Keep the `-` lined up 
 | `references` | No | List of sources |
 | `zoom` | No | How close the map zooms in for this event (1 to 18). Overrides `click_zoom`. |
 | `marker_type` | No | Color group of the point, from `map: marker_type` (see "Marker colors") |
+| `radius_km` | No | Size of the circle shown around the point when it is selected, in kilometers. `0` = no circle. Overrides the map `radius_km`. |
 
 If you leave out a field that is not required, that part is simply hidden.
 
@@ -179,11 +180,28 @@ map:
   center: [48.0, 8.0]   # Where the map starts
   zoom: 4               # 1 = whole world, 18 = one street
   click_zoom: 6         # How close the map zooms in when a point is clicked
+  radius_km: 300        # Circle around a selected point, in kilometers
 ```
 
 - `click_zoom` is optional. If you leave it out, clicking a point only moves the map to it.
 - An event's own `zoom` wins over `click_zoom`, so you can zoom closer on one special place.
 - Zoom guide: 2 = most of the world, 4 = a continent, 6 = a large country, 8 = a region, 10 = a city.
+
+### Highlight circle
+
+When a reader selects a point, the map can draw a soft circle around it to show the region the event is about.
+
+- `radius_km` under `map:` sets the circle size for every event. Leave it out for no circles.
+- `radius_km` in an event sets the size for that event only. Use `0` to turn the circle off for one event.
+- The circle uses the point's color (`marker_type`).
+- The map zooms to show the whole circle, but never closer than `click_zoom`. An event's own `zoom` wins.
+- Size guide: 100 = a city and its area, 300 = a small country, 600 = a large country, 1500 = a large empire.
+
+```yaml
+      - title: "Pax Mongolica"
+        location: [48.5, 52.0]
+        radius_km: 1500
+```
 
 A period can also have its own `center` and `zoom`. If it does not, the map zooms to fit all of its events.
 

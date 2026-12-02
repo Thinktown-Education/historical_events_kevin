@@ -80,6 +80,7 @@ map:
   center: [41.88, -87.63]   # [latitude, longitude]
   zoom: 5
   click_zoom: 6             # Optional. Zoom level when a marker is clicked.
+  radius_km: 300            # Optional. Circle (km) around a selected marker; events can override.
   marker_type:              # Optional. Marker color groups; events pick one with marker_type.
     war: "#6d2e46"
   # Optional. Leave as-is to use OpenStreetMap.

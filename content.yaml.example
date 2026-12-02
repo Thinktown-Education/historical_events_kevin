@@ -23,6 +23,9 @@ map:
   # Optional: how close the map zooms in when a point is clicked.
   # Leave it out to only move the map, not zoom in.
   click_zoom: 6
+  # Optional: circle around a selected point, in kilometers.
+  # An event can set its own radius_km. Use 0 for no circle.
+  radius_km: 150
   # Optional: marker colors. Put colors in "quotes".
   # Add  marker_type: name  to an event to use one.
   marker_type:

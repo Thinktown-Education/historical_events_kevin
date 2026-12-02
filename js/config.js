@@ -6,6 +6,7 @@ const DEFAULT_ATTRIBUTION =
 const MEDIA_TYPES = ['image', 'video', 'youtube'];
 const IMAGE_FITS = ['contain', 'cover'];
 const MAX_ZOOM = 19;
+const MAX_RADIUS_KM = 5000;
 
 export class ConfigError extends Error {
   constructor(message, problems = []) {
@@ -62,7 +63,7 @@ function normalizeConfig(data, problems) {
   }
   const usedIds = new Set();
   data.periods.forEach((period, i) => {
-    config.periods.push(normalizePeriod(period, i, usedIds, config.map.markerTypes, problems));
+    config.periods.push(normalizePeriod(period, i, usedIds, config.map, problems));
   });
   return config;
 }
@@ -74,11 +75,13 @@ function normalizeMap(map, problems) {
     tiles: DEFAULT_TILES,
     attribution: DEFAULT_ATTRIBUTION,
     clickZoom: null,
+    radiusKm: 0,
     markerTypes: new Map(),
   };
   if (map.center != null) result.center = latLng(map.center, 'map: "center"', problems) || result.center;
   if (map.zoom != null) result.zoom = zoomLevel(map.zoom, 'map: "zoom"', problems) ?? result.zoom;
   if (map.click_zoom != null) result.clickZoom = zoomLevel(map.click_zoom, 'map: "click_zoom"', problems);
+  if (map.radius_km != null) result.radiusKm = radiusKm(map.radius_km, 'map: "radius_km"', problems);
   if (map.tiles != null) {
     const tiles = text(map.tiles);
     if (/^https?:\/\//i.test(tiles)) {
@@ -124,7 +127,7 @@ function readableTextColor(hex) {
   return (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#1f2933' : '#ffffff';
 }
 
-function normalizePeriod(period, index, usedIds, markerTypes, problems) {
+function normalizePeriod(period, index, usedIds, mapSettings, problems) {
   const fallback = `Period ${index + 1}`;
   if (!isObject(period)) {
     problems.push(`${fallback} is not in the expected format.`);
@@ -154,11 +157,12 @@ function normalizePeriod(period, index, usedIds, markerTypes, problems) {
     problems.push(`${label}: "events" must be a list. Start each event with "- title:".`);
     return result;
   }
-  result.events = period.events.map((event, j) => normalizeEvent(event, j, label, markerTypes, problems));
+  result.events = period.events.map((event, j) => normalizeEvent(event, j, label, mapSettings, problems));
   return result;
 }
 
-function normalizeEvent(event, index, periodLabel, markerTypes, problems) {
+function normalizeEvent(event, index, periodLabel, mapSettings, problems) {
+  const { markerTypes } = mapSettings;
   const fallback = `${periodLabel}, event ${index + 1}`;
   if (!isObject(event)) {
     problems.push(`${fallback} is not in the expected format.`);
@@ -189,6 +193,7 @@ function normalizeEvent(event, index, periodLabel, markerTypes, problems) {
     location,
     marker,
     zoom: event.zoom == null ? null : zoomLevel(event.zoom, `${label}: "zoom"`, problems),
+    radiusKm: event.radius_km == null ? mapSettings.radiusKm : radiusKm(event.radius_km, `${label}: "radius_km"`, problems),
     media: event.media == null ? null : normalizeMedia(event.media, label, problems),
     body: paragraphs(event.body),
     seeAlso: normalizeLinks(event.see_also, label, problems),
@@ -292,6 +297,14 @@ function zoomLevel(value, where, problems) {
   if (typeof value !== 'number' || value < 0 || value > MAX_ZOOM) {
     problems.push(`${where} must be a number from 0 to ${MAX_ZOOM}.`);
     return null;
+  }
+  return value;
+}
+
+function radiusKm(value, where, problems) {
+  if (typeof value !== 'number' || value < 0 || value > MAX_RADIUS_KM) {
+    problems.push(`${where} must be a number of kilometers from 0 to ${MAX_RADIUS_KM}. Use 0 for no circle.`);
+    return 0;
   }
   return value;
 }
